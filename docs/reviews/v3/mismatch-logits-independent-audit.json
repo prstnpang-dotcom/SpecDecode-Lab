@@ -1,0 +1,58 @@
+{
+  "scope": "independent CPU vector recomputation; no GPU; finite-precision path association, not uniquely localized kernel causation",
+  "checks": {
+    "same_43_prefix": true,
+    "native_and_instrumented_outputs_equal": true,
+    "prefix_positions": true,
+    "visible_at42": true,
+    "raw_argmax_matches_outputs": true,
+    "all_vectors_finite": true,
+    "max_difference": true,
+    "fresh_reference_same_prefix": true,
+    "script_hash": true
+  },
+  "passed": true,
+  "vectors": {
+    "AR-position42": {
+      "shape": [
+        50304
+      ],
+      "all_finite": true,
+      "argmax": 1469,
+      "token1469": 13.9921875,
+      "token7016": 13.9921875,
+      "top2_margin": 0.0
+    },
+    "FIXED_K4-position42": {
+      "shape": [
+        50304
+      ],
+      "all_finite": true,
+      "argmax": 7016,
+      "token1469": 13.9921875,
+      "token7016": 14.0,
+      "top2_margin": 0.0078125
+    },
+    "FRESH_NO_CACHE-position42": {
+      "shape": [
+        50304
+      ],
+      "all_finite": true,
+      "argmax": 1469,
+      "token1469": 14.0078125,
+      "token7016": 14.0,
+      "top2_margin": 0.0078125
+    }
+  },
+  "max_AR_vs_k4_logit_abs_difference": 0.078125,
+  "hashes": {
+    "position42-logits.pt": "a3ce92790985d412a7a132c154bf72c53e94d7fbc6a976f1fb50ea366daa95e2",
+    "result.json": "b105d6bf29762e46a0ff64ae3d1b1165e8adbc35a3ae911381f3c8b0ae0977b3"
+  },
+  "limits": [
+    "Different query lengths and cache histories co-vary; no identical-KV controlled shape intervention.",
+    "Layer0 mask counts and positions are checked, not every layer cache tensor equality.",
+    "Raw target logits retained; processed logits and internal candidate submission trace not separately captured.",
+    "Single exposed source; no universal equality or failure frequency inference."
+  ]
+}

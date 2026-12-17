@@ -1,0 +1,356 @@
+{
+  "scope": "real Q/K same-input operator correctness, not model repair or performance; fixed engineering tolerance",
+  "cases": [
+    {
+      "model": "target",
+      "prompt": "The capital of France is",
+      "layer": 0,
+      "case": "prefill",
+      "query_shape": [
+        1,
+        16,
+        5,
+        128
+      ],
+      "key_shape": [
+        1,
+        16,
+        5,
+        128
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.0036706924438476562,
+      "relative_l2_score_error": 0.0002088233013637364,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "target",
+      "prompt": "The capital of France is",
+      "layer": 0,
+      "case": "single-query",
+      "query_shape": [
+        1,
+        16,
+        1,
+        128
+      ],
+      "key_shape": [
+        1,
+        16,
+        5,
+        128
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.0019431114196777344,
+      "relative_l2_score_error": 0.00020748305541928858,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "The capital of France is",
+      "layer": 0,
+      "case": "prefill",
+      "query_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.007488250732421875,
+      "relative_l2_score_error": 0.00020271286484785378,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "The capital of France is",
+      "layer": 0,
+      "case": "single-query",
+      "query_shape": [
+        1,
+        12,
+        1,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.007488250732421875,
+      "relative_l2_score_error": 0.00021601015760097653,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "The capital of France is",
+      "layer": 8,
+      "case": "prefill",
+      "query_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "raw_prefill_nonfinite": 30,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 3.42578125,
+      "relative_l2_score_error": 0.00018025192548520863,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "The capital of France is",
+      "layer": 8,
+      "case": "single-query",
+      "query_shape": [
+        1,
+        12,
+        1,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "raw_prefill_nonfinite": 30,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 3.4267578125,
+      "relative_l2_score_error": 0.0002499188994988799,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "target",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 0,
+      "case": "prefill",
+      "query_shape": [
+        1,
+        16,
+        21,
+        128
+      ],
+      "key_shape": [
+        1,
+        16,
+        21,
+        128
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.0049457550048828125,
+      "relative_l2_score_error": 0.00020385127572808415,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "target",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 0,
+      "case": "single-query",
+      "query_shape": [
+        1,
+        16,
+        1,
+        128
+      ],
+      "key_shape": [
+        1,
+        16,
+        21,
+        128
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.0037660598754882812,
+      "relative_l2_score_error": 0.0002166128106182441,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "target",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 20,
+      "case": "prefill",
+      "query_shape": [
+        1,
+        16,
+        21,
+        128
+      ],
+      "key_shape": [
+        1,
+        16,
+        21,
+        128
+      ],
+      "raw_prefill_nonfinite": 21,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 2.00146484375,
+      "relative_l2_score_error": 0.00021237741748336703,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "target",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 20,
+      "case": "single-query",
+      "query_shape": [
+        1,
+        16,
+        1,
+        128
+      ],
+      "key_shape": [
+        1,
+        16,
+        21,
+        128
+      ],
+      "raw_prefill_nonfinite": 21,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.4935302734375,
+      "relative_l2_score_error": 0.00023583591973874718,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 0,
+      "case": "prefill",
+      "query_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.00777435302734375,
+      "relative_l2_score_error": 0.00020085748110432178,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 0,
+      "case": "single-query",
+      "query_shape": [
+        1,
+        12,
+        1,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "raw_prefill_nonfinite": 0,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 0.0065460205078125,
+      "relative_l2_score_error": 0.000204042240511626,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 4,
+      "case": "prefill",
+      "query_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "raw_prefill_nonfinite": 63,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 3.9931640625,
+      "relative_l2_score_error": 0.00021849226322956383,
+      "allclose_rtol_0_002_atol_0_03": true
+    },
+    {
+      "model": "draft",
+      "prompt": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "layer": 4,
+      "case": "single-query",
+      "query_shape": [
+        1,
+        12,
+        1,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "raw_prefill_nonfinite": 63,
+      "fused_finite": true,
+      "probabilities_finite": true,
+      "output_finite": true,
+      "max_absolute_score_error": 1.9619140625,
+      "relative_l2_score_error": 0.0002505302254576236,
+      "allclose_rtol_0_002_atol_0_03": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "path": "docs\\plans\\2026-11-28-tonight-plan.md",
+    "sha256": "be0bbb5ed260a7ab67f843e092379df91ec4fa0064fd0f72765e9f4ae4bc82d1"
+  },
+  {
+    "path": "docs\\plans\\2026-11-28-specdecode-plan.md",
+    "sha256": "85231b8a2d6bab77bffbab35f8d2f24110f73a868f5093ce67c265df69d8b640"
+  },
+  {
+    "path": "docs\\research\\experiment-protocol.md",
+    "sha256": "14e8fe0459e9c14fbb0fbe7c9452b3a502c89d9ba217ca9a8b71563815014d57"
+  },
+  {
+    "path": "docs\\research\\learning-route.md",
+    "sha256": "fc368ed9925fdcefd5031d69325485e36ad2459eb9702608cd55838e7437e135"
+  },
+  {
+    "path": "docs\\research\\literature-audit.md",
+    "sha256": "2da2d15b163e348ed245be9d8be0210f317abf9587f8789bca0a0933f1720a4a"
+  },
+  {
+    "path": "docs\\research\\implementation-audit.md",
+    "sha256": "59515ccef5697bc99194ef346a2cbb514be5469d5e6e23f7ba59a9c3be41aa9e"
+  },
+  {
+    "path": "docs\\reviews\\author-response-v1.md",
+    "sha256": "5de56bed4ef13bde41c1609098a158c6f5595ad355b40440380dabf93c6021dd"
+  },
+  {
+    "path": "evidence\\environment\\project-location.json",
+    "sha256": "5bda4b5eb30a2ba6459d4f864a82912a8d519351f55f89ff6b72b918def27253"
+  }
+]

@@ -1,0 +1,14 @@
+.venv/
+.cache/
+__pycache__/
+.env*
+models/
+build/
+tmp/
+*.bin
+*.pt
+*.safetensors
+*.npz
+*.zip
+data/wikitext-private/
+data/wikitext-source/

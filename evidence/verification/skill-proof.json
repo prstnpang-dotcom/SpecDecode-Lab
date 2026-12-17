@@ -1,0 +1,6 @@
+{
+  "expected_exit": 0,
+  "actual_exit": 0,
+  "command": "scripts/run.ps1 doctor --out evidence/verification/doctor-02",
+  "scope": "Generated skill actual doctor journey; frozen Pythia journey still blocked"
+}

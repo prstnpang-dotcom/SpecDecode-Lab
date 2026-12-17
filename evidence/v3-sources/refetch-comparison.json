@@ -1,0 +1,6 @@
+{
+  "fresh_sha256": "105B1B2DC605D574D585E3DE3FBBB12964BC56731D4C920CCF422A1C9C361E89",
+  "existing_sha256": "105B1B2DC605D574D585E3DE3FBBB12964BC56731D4C920CCF422A1C9C361E89",
+  "normalized_equal": true,
+  "note": "Normalization removes CRLF/LF and trailing newline only; static code comparison"
+}

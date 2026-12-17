@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-11-29T16:34:15.751087+00:00",
+  "argv": [
+    "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+    "smoke",
+    "--out",
+    "evidence/verification/smoke-v36-02"
+  ],
+  "code_hash": "2b65c52ed061e9b0fe801cfae13a8a3eb4dbc27767f5ff8b3336ccd68eb42703",
+  "status": "started"
+}

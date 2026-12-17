@@ -1,0 +1,52 @@
+not require the same sampled sequence under the same random seed, nor does it guarantee equality between numerically
+different realizations of 𝑝𝑖.
+Our experiments use greedy decoding, not the random test in (1). With a fixed tie rule, define 𝑔𝑖 = arg max𝑣∈𝑉 𝑝𝑖(𝑣)
+and
+𝐽 = min({𝑖 ∈ {1, … , 𝑘} ∶ 𝑥𝑖 ≠ 𝑔𝑖} ∪ {𝑘 + 1}), 𝐴 = 𝐽 − 1. (2)
+The first 𝐴 draft tokens are committed. If 𝐽 ≤ 𝑘, the target correction 𝑔𝐽 is committed and the remaining draft suffix is
+discarded; if 𝐽 = 𝑘+1, an extra target token is committed. Thus a round emits 𝐴+1 tokens before EOS or the remaining
+output budget truncates it. As a teaching example, a draft A B C against target continuation A B X Y commits A B X; C is
+rejected and Y still needs the next committed-prefix evaluation. This example is illustrative, not an experimental row or
+a completed user learning assessment. Identical target argmax values at every committed prefix imply greedy sequence
+equality by induction, even if draft quality is poor.
+To connect acceptance to cost, suppose the conditional probability that the next candidate is accepted, given that all
+earlier candidates were accepted, is a constant 𝛼. For a fixed 𝑘, no EOS, and enough remaining output budget, the
+tail-sum identity gives [1, Section 3]
+𝐸[𝐴 + 1] =
+𝑘
+∑
+𝑗=0
+𝑃 (𝐴 ≥ 𝑗) =
+𝑘
+∑
+𝑗=0
+𝛼𝑗 = {(1 − 𝛼𝑘+1)/(1 − 𝛼), 𝛼 < 1, 𝑘 + 1, 𝛼 = 1. (3)
+Let 𝑑 be seconds per draft step, 𝑣(𝑘) seconds per target verification block, 𝑜(𝑘) the other per-round overhead, and
+𝑡 seconds per ordinary target decoding step. Under stationary round costs and long enough outputs, the approximate
+throughput ratio is
+𝑆cost(𝑘) ≈ 𝑡𝐸[𝐴 + 1] 𝑘𝑑 + 𝑣(𝑘) + 𝑜(𝑘) , 𝑆cost(𝑘) > 1 ⟺ 𝑡𝐸[𝐴 + 1] > 𝑘𝑑 + 𝑣(𝑘) + 𝑜(𝑘). (4)
+With 𝑣(𝑘) = 𝑡, 𝑜(𝑘) = 0, and 𝑐 = 𝑑/𝑡, (4) reduces to the idealized 𝐸[𝐴 + 1]/(1 + 𝑘𝑐) model in [1]. Increasing 𝑘
+increases possible accepted work but also adds draft work and can increase verification cost. For 𝑘 = 4, the numerator in
+(4) contains 1 + 𝛼 + 𝛼2 + 𝛼3 + 𝛼4; high acceptance alone cannot offset arbitrarily large costs. The pilot does not estimate
+a constant 𝛼, 𝑑, or 𝑣(𝑘), and its 32-token cap violates a long-output approximation near termination. We therefore use
+(3)-(4) to explain the trade-off, not to predict this GPU’s speed or infer an optimal 𝑘 from target-call counts.
+2.3 Existing adaptive policies
+Hugging Face introduced confidence-based dynamic speculation in assisted generation: drafting can stop before a con-
+figured maximum when assistant confidence falls below a threshold [3]. SpecDec++ formulates candidate-length choice
+as a decision problem and adds an acceptance-prediction head [4]. BanditSpec treats speculative configuration as an
+online bandit action and includes ordinary decoding in the action space [5]. Nightjar studies dynamic serving decisions,
+including turning speculation off and accounting for the cost of restarting the draft path [6]. Learning to Draft directly
+optimizes cycle throughput with co-adaptive policies rather than relying only on acceptance proxies [7]. Sequoia includes
+hardware-aware optimization of speculative tree shape [8].
+These systems differ materially from our chain-drafting, batch-one, request-level pilot. We do not reproduce their training
+procedures, serving schedulers, tree construction, or theoretical guarantees. Their relevance is instead a novelty boundary:
+dynamic length, cost awareness, disabling speculation, and hardware-conditioned lookup already exist. Our contribution
+is the controlled evaluation and engineering evidence for one constrained setting.
+2.4 Numerical reproducibility as a performance prerequisite
+PyTorch documents that floating-point computations that are mathematically identical need not be bitwise identical, and
+that batched or sliced computation can differ from element-wise execution [9]. In assisted generation, the target verifies
+several candidate positions in one call, whereas AR typically advances one token at a time. The target distribution is
+an algorithmic object; the realized logits are produced by finite-precision kernels, cache states, and operation shapes.
+We therefore make exact token-ID equality an acceptance gate for performance analysis rather than assuming that finite
+logits or identical text semantics are sufficient.
+3

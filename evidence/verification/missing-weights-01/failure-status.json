@@ -1,0 +1,6 @@
+{
+  "ended_utc": "2026-11-28T02:23:57.565888+00:00",
+  "error": "FileNotFoundError(2, 'No such file or directory')",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py\", line 92, in <module>\n    try:main()\n        ^^^^^^\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py\", line 35, in main\n    start_gpu_budget();runner=Runner()\n                              ^^^^^^^^\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\runner.py\", line 24, in __init__\n    verified=json.loads((ROOT/'evidence/runtime/model-verification.json').read_text())\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\tools\\python\\Lib\\pathlib.py\", line 1028, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\tools\\python\\Lib\\pathlib.py\", line 1014, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\AI-Projects\\\\SpecDecode-Lab\\\\evidence\\\\runtime\\\\model-verification.json'\n",
+  "status": "failed; no performance conclusion"
+}

@@ -1,0 +1,10 @@
+{
+  "case_count": 14,
+  "all_local_checks": true,
+  "max_absolute_score_error": 3.9931640625,
+  "max_relative_l2_score_error": 0.0002505302254576236,
+  "cases_with_original_nonfinite": 6,
+  "source_sha256": "ac5c148b144471be1767a1d6d01221aaad96b59fcbb1249bf92139651633a9c4",
+  "script_sha256": "dbf733f6bf3ae44534018adf12e6fbe9ff0a79242b745573d5ba31a0d7457f94",
+  "scope": "C read/recompute JSON metrics only; qlen1 is prefill slice, not actual KV transition"
+}

@@ -1,0 +1,44 @@
+{
+  "checked_date": "2026-11-28",
+  "wheel_body_downloaded": false,
+  "official_sha256": "f2f1c68c7957ed8b6b56fc450482eb3fa53947fb74838b03834a1760451cf60f",
+  "probes": [
+    {
+      "method": "HEAD",
+      "url": "https://mirrors.aliyun.com/pytorch-wheels/cu126/torch-2.9.1%2Bcu126-cp312-cp312-win_amd64.whl",
+      "final": "https://mirrors.aliyun.com/pytorch-wheels/cu126/torch-2.9.1%2Bcu126-cp312-cp312-win_amd64.whl",
+      "status": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "2584508946",
+        "Accept-Ranges": "bytes"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://mirror.sjtu.edu.cn/pytorch-wheels/cu126/torch/",
+      "final": "https://mirror.sjtu.edu.cn/pytorch-wheels/cu126/torch/",
+      "status": 200,
+      "headers": {
+        "Content-Length": "126821",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "matches": [
+        "/pytorch-wheels/cu126/torch-2.9.1%2Bcu126-cp312-cp312-win_amd64.whl#sha256=f2f1c68c7957ed8b6b56fc450482eb3fa53947fb74838b03834a1760451cf60f"
+      ]
+    },
+    {
+      "method": "HEAD",
+      "url": "https://mirror.sjtu.edu.cn/pytorch-wheels/cu126/torch-2.9.1%2Bcu126-cp312-cp312-win_amd64.whl",
+      "final": "https://s3.jcloud.sjtu.edu.cn/899a892efef34b1b944a19981040f55b-oss01/pytorch-wheels/cu126/torch-2.9.1%2Bcu126-cp312-cp312-win_amd64.whl",
+      "status": 200,
+      "headers": {
+        "Server": "openresty/1.13.6.1",
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "2584508946",
+        "Accept-Ranges": "bytes"
+      }
+    }
+  ]
+}

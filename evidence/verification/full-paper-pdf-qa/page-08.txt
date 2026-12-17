@@ -1,0 +1,54 @@
+6. Results
+6.1 Calibration selected AR everywhere
+All 16 calibration calls completed with exact output agreement. The pooled GLOBAL costs were approximately 0.02865
+seconds per generated token for AR and 0.03192 for fixed k4. The short bucket gave 0.02836 versus 0.03221; the long
+bucket gave 0.02894 versus 0.03163. GLOBAL and both BUCKET groups therefore selected AR and were marked
+uncertain. The retained calibration acquisition cost was 17.174 seconds; warmup plus acquisition and fitting was 19.809
+seconds before serialization.
+For a concrete application of (5), the pooled k4 cost is 0.03191870 s/token, while the rule requires at most 0.95 ×
+0.02865014 = 0.02721763 s/token. The candidate misses this criterion before any claim about statistical significance.
+Both policies reuse the same 16 calibration calls, so their acquisition costs must not be counted twice when comparing
+BUCKET with GLOBAL.
+6.2 Tested-request correctness
+All 80 observation rows completed without runtime errors. Every row recorded finite raw logits and a valid binary
+attention mask. For each of the eight sources, all five methods and both repeats emitted the same token-ID sequence.
+Together with the 16 calibration rows, v3.6 produced exact agreement on all 96 required requests. This is evidence for
+the tested conditions, not a proof of general equivalence.
+The reference is FP32 AR: O-S-P1’s twelfth generated token is 7016, whereas the earlier FP16 AR emitted 1469. The
+gate therefore establishes agreement within the tested FP32 protocol, not agreement across precisions or with exact-real
+arithmetic.
+6.3 Latency summaries
+Table 2 reports the primary latency summaries. Fixed k4 had a ratio of mean latencies of 1.011, a 1.1% descriptive
+advantage, while the mean of source ratios was 1.076. HF dynamic had a ratio of means of 0.990, a 1.0% descriptive
+disadvantage, while its mean of source ratios was 1.119. The opposite directions for HF dynamic are not a contradiction:
+source latencies receive different implicit weights under the two estimands. They are evidence that one headline ratio is
+fragile in this small heterogeneous pilot.
+Table 2: FP32 observation latency. Ratios above one favor the method. Ranges are across eight source medians; repeats
+are not independent samples.
+Method
+Ratio of mean
+latencies
+Mean of
+source ratios Source range
+Sources slower
+than AR Selector action
+Fixed k4 1.011 1.076 0.743-1.432 3/8 Fixed k4
+HF dynamic 0.990 1.119 0.536-1.696 3/8 Native dynamic
+GLOBAL 1.001 1.001 0.992-1.016 5/8 AR on 16/16 rows; uncertain
+BUCKET 0.997 0.997 0.988-1.010 7/8 AR on 16/16 rows; uncertain
+Excluding exposed O-S-P1 did not create a stable overall direction. Fixed k4 had a ratio of means of 0.990 and a mean
+of source ratios of 1.060. HF dynamic had 0.984 and 1.131. GLOBAL and BUCKET are AR executions selected by
+different lookup paths. Their near-one ratios contain measured timing variation and control-path work, which this design
+does not isolate causally; they do not demonstrate speculative-decoding effectiveness or equivalence to AR.
+The mean representative AR latency is 0.92194389 s and fixed k4 latency 0.91161446 s. Equation (6) gives 𝑅𝑘4 =
+0.92194389/0.91161446 = 1.01133092, 𝑄𝐴𝑅 = 32/0.92194389 = 34.7093 tokens/s, and 𝑄𝑘4 = 35.1026 tokens/s.
+The exact relative latency reduction is 1 − 1/𝑅𝑘4 = 1.1204%. For HF dynamic, ̄𝐿 = 0.93131026 s and 𝑄 = 34.3602
+tokens/s. These are warm single-request workload summaries, not a new service throughput experiment.
+On O-S-F1, ℓ𝐴𝑅 = 0.91037485 s and ℓ𝐻𝐹 = 0.53686005 s: 𝑠 = 1.69573961, a 41.03% latency reduction. On
+O-L-P1, the corresponding times are 0.92497845 and 1.72723325 s: 𝑠 = 0.53552608, an 86.73% increase. The latter
+source receives approximately 23.18% weight in 𝑅𝐻𝐹 , but only 12.5% in 𝑀𝐻𝐹 . This concrete weighting explains how
+𝑅𝐻𝐹 = 0.98994281 and 𝑀𝐻𝐹 = 1.11914586 can coexist. Both speculative baselines have 𝐷 = 3/8 = 37.5%; their
+worst increases are 34.62% (fixed k4) and 86.73% (HF).
+The maximum within-source two-repeat range in (9) is 2.90% for AR, 8.58% for fixed k4, and 12.18% for HF dynamic.
+For HF versus AR on O-S-C1, paired savings change from +0.00291030 s to −0.05488880 s. These observations
+8

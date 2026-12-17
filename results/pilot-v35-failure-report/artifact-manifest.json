@@ -1,0 +1,27 @@
+{
+  "scope": "real stopped-pilot report; diagnostic figure only",
+  "diagnostic_sha256": "b105d6bf29762e46a0ff64ae3d1b1165e8adbc35a3ae911381f3c8b0ae0977b3",
+  "generator_sha256": "bbfa1e6440518d0e4e8db44c9428b7779d9b8e1d55662e50923d8726d9ca5acb",
+  "artifacts": [
+    {
+      "path": "docs\\manuscript\\engineering-case-study-en.md",
+      "sha256": "1a45b260b11e675e1ca0ae3e17c7465cbb6b13dd6ece3e2efdc212ed5b40d4f5"
+    },
+    {
+      "path": "docs\\manuscript\\engineering-case-study-zh.md",
+      "sha256": "a4690279d03fbf13c12cdf89eab9499d3fbded1003f93b0bf82f70de43c93b00"
+    },
+    {
+      "path": "output\\pdf\\specdecode-engineering-case-study-en.pdf",
+      "sha256": "1d042d78dec98d88084705ef23c2d5074ee616c86610952eda108bde081c4ceb"
+    },
+    {
+      "path": "output\\pdf\\specdecode-engineering-case-study-zh.pdf",
+      "sha256": "0c6bc78b52fa1ea66659ded3b9e10a9bbe4b516da4d2bde4ff3e7d5a0ee6108d"
+    },
+    {
+      "path": "results\\pilot-v35-failure-report\\figure-1-logit-diagnostic.png",
+      "sha256": "421f63aa345963d7606b86013eaad523205e6983b02b580930c9739aeb344518"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "ended_utc": "2026-11-29T16:03:02.962367+00:00",
+  "error": "RuntimeError('correctness failure; stop')",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py\", line 92, in <module>\n    try:main()\n        ^^^^^^\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py\", line 77, in main\n    write(out/'failure.json',{'reason':'token mismatch','rows':paired});raise RuntimeError('correctness failure; stop')\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: correctness failure; stop\n",
+  "status": "failed; no performance conclusion"
+}

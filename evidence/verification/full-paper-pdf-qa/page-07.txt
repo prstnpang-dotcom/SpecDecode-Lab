@@ -1,0 +1,41 @@
+We then changed query shape and cache history separately. An AR cache followed by a five-position verification-shaped
+query still selected 1469. A fixed-k4 cache history followed by one-token queries also selected 1469. Only the original
+combination of verification shape and cache history selected 7016. Cache tensors differed from position 0 at layer 1 and
+above, but the experiment did not separately isolate prefill length or identify a unique faulty kernel. Applying an FP32
+language-model head to the AR path’s FP16 hidden state ranked 7016 first by 0.00125, already below half an FP16 step
+near 14.
+FP16 AR FP16 fixed k4 Shape only History only FP32 fresh
+0.000
+0.002
+0.004
+0.006
+0.008logit(7016) − logit(1469)
+tie → 1469
+7016 by 0.0078125
+tie → 1469 tie → 1469 7016 by 6.39e-05
+Figure 2: The FP16 fixed-k4 path moved token 7016 one representable FP16 step above token 1469. Shape-only and
+history-only interventions returned ties resolved as token 1469. A fresh full FP32 forward selected 7016 by only 6.39e-5.
+5.3 One-change FP32 protocol
+Let 𝑧 ∈ ℝ|𝑉 | be a reference logit vector, 𝑣∗ = arg max𝑣 𝑧𝑣 its unique winner, Δ = 𝑧𝑣∗ − max𝑣≠𝑣∗ 𝑧𝑣 its top-two margin,
+and ̃𝑧 = 𝑧 + 𝑒 another computation with ‖𝑒‖∞ ≤ 𝜖. For every competitor,
+̃𝑧𝑣∗ − ̃𝑧𝑣 ≥ 𝑧𝑣∗ − 𝑧𝑣 − 2𝜖 ≥ Δ − 2𝜖. Δ > 2𝜖 ⟹ arg max ̃𝑧 = 𝑣∗. (10)
+This is a sufficient stability condition, derived from the triangle inequality, not a fitted error bound. At equality a tie is
+possible; failure of the condition does not imply a flip. In particular, no uniform 𝜖 bound for this network was established.
+For positive normal binary numbers in the binade [2𝑒, 2𝑒+1) with precision 𝑏 including the implicit leading bit, the
+adjacent-number spacing is ulp𝑏(𝑧) = 2𝑒−(𝑏−1). Binary16 has 𝑏 = 11 and binary32 𝑏 = 24 [13, 14]. Near 14, 𝑒 = 3,
+hence
+ulp16 = 2−7 = 0.0078125, ulp32 = 2−20 = 9.5367431640625 × 10−7. (11)
+One correctly rounded, round-to-nearest conversion within this binade has at most half an ulp of rounding error; an entire
+network does not. The observed fresh FP32 margin, 6.389617919921875 × 10−5, equals 67 local FP32 ulps and only
+67/8192 ≈ 0.00818 FP16 ulps. Figure 2’s FP16 jump is exactly one local FP16 ulp. This scale comparison explains
+sensitivity, but treating the FP32 forward as an exact-real oracle or substituting half an ulp for the network error 𝜖 in (10)
+would be unjustified.
+A fresh full FP32 forward on the exposed prefix gave logits 14.0185671 and 14.0185032 for tokens 7016 and 1469, a
+margin of 6.39e-5. Together with the replay, this is consistent with path-dependent finite-precision effects near a small
+margin. The observed shape/history dependence does not isolate the responsible arithmetic operations, establish a cache
+bug or a single defective kernel, or guarantee general bitwise equivalence in FP32.
+Protocol v3.6 changed one factor: both models and all methods used FP32 weights, KV cache, attention, and activations.
+Model revisions, inputs, methods, fixed k, dynamic settings, selector rules, thresholds, seeds, token budgets, guards, and
+stop rules remained fixed. A regression test failed under the frozen v3.5 code and passed under v3.6. The new freeze
+was recorded before calibration or observation.
+7

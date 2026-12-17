@@ -1,0 +1,5 @@
+{
+  "status": "stopped by A before GPU for independent C watcher review",
+  "elapsed_seconds": 70.0,
+  "scope": "correctness only, no performance gate bypass"
+}

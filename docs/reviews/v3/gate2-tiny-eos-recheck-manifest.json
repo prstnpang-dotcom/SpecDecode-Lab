@@ -1,0 +1,26 @@
+[
+  {
+    "path": "scripts/verify_hf_tiny.py",
+    "sha256": "46f52f65f6896af70cec6c8cf6587739e8c047688d3b366a8dd1ded737a05e4c"
+  },
+  {
+    "path": "evidence/verification/tiny-hf-03/result.json",
+    "sha256": "a40af183c4201d6423e23f86080888a3623e8aa6bfef1ede4fdda79f23810b9a"
+  },
+  {
+    "path": "docs/reviews/v3/independent-tiny-hf-03/result.json",
+    "sha256": "a40af183c4201d6423e23f86080888a3623e8aa6bfef1ede4fdda79f23810b9a"
+  },
+  {
+    "path": "src/specdecode_lab/runner.py",
+    "sha256": "e46ab5f1ea7dcb3af2296ae7e8523ada0c879a0c92eca8273d3dbf1aabbe3b0b"
+  },
+  {
+    "path": "src/specdecode_lab/__main__.py",
+    "sha256": "83a4be66a2f482187a0a422f87edc98fbb9240a04642d567d5dc92b2826a8063"
+  },
+  {
+    "path": "evidence/runtime/pip-check-torch28-accelerate.log",
+    "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+  }
+]

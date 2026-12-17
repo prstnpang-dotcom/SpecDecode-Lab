@@ -1,0 +1,46 @@
+{
+  "recorded_at": "2026-11-28T10:00:40.1029572+08:00",
+  "purpose": "B source binding; not review approval",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "ab8793fa2cad3b93218c92a2a6d6053a7c4cbbbbf014d56d6c0ab829e7b15d57",
+      "bytes": 2263
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "018462971b71d49b83f722d42138aa46847b10b7e1917f3bd7706bb9b7eb0d62",
+      "bytes": 2013
+    },
+    {
+      "path": "docs/plans/2026-11-28-contribution-plan-v3.md",
+      "sha256": "85fd95607bd400b36bb90e134b79b7665e96067bb03d07d5b452cf46e2bee156",
+      "bytes": 7980
+    },
+    {
+      "path": "docs/research/experiment-protocol.md",
+      "sha256": "2fa7b26d8af64b258cb4eebb009945ae7db9b5a937cf4db3d4779b6f14d949e4",
+      "bytes": 11100
+    },
+    {
+      "path": "evidence/upstream/candidate_generator.py",
+      "sha256": "105b1b2dc605d574d585e3de3fbbb12964bc56731d4c920ccf422a1c9c361e89",
+      "bytes": 91620
+    },
+    {
+      "path": "evidence/upstream/generation_utils.py",
+      "sha256": "813e2c5f514d86f8db0d8ae5efe9d12140fc8f679695bb9b1bfe45463c1a342b",
+      "bytes": 247073
+    },
+    {
+      "path": "evidence/upstream/configuration_utils.py",
+      "sha256": "e78ea3a103545b8df1c98f77808ea93ecf7c2fe0d0675cfcf8f6fc5d7672d408",
+      "bytes": 103783
+    },
+    {
+      "path": "evidence/upstream/pythia-manifest.json",
+      "sha256": "adfb7cecbf549ec110e96234b67bc1acb32196c580cea313d3b87093f1a02b9f",
+      "bytes": 3208
+    }
+  ]
+}

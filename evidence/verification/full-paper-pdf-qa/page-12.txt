@@ -1,0 +1,49 @@
+The 6 December revision adds formulas and recomputes existing logs without new model runs. Paper-writing and PDF
+workflows supported editing; the experimental-design workflow from Scientific Agent Skills [15] informed the replica-
+tion and inference checks. Workflow use is assistance, not evidence of experimental validity. Archived originals and the
+revision manifest retain the distinction between this explanatory revision and the frozen v3.6 experiment.
+10. Conclusion
+On this RTX 4060 Laptop GPU, Pythia model pair, FP32 runtime, batch-one greedy setting, and small synthetic pilot,
+speculative decoding did not show a stable aggregate latency advantage. Fixed k4 was approximately at parity by one
+summary and favorable by another; the native dynamic assistant changed direction across the same summaries; both
+methods showed large source-level gains and regressions. GLOBAL and BUCKET correctly defaulted to AR, leaving
+no evidence of bucket value or calibration payback.
+The stronger result was methodological. An exact-ID gate exposed a real FP16 near-tie disagreement that finite-logit
+checks would have missed. Controlled replay narrowed the mechanism to the combination of query shape and cache
+history, and a one-change FP32 protocol restored equality on all tested requests without relaxing the gate. For small-
+system inference studies, negative speed results, numerical counterexamples, and explicit aggregation choices can be
+more informative than a single optimized throughput number.
+References
+[1] Y. Leviathan, M. Kalman, and Y. Matias, “Fast Inference from Transformers via Speculative Decoding,” in Proceed-
+ings of the 40th International Conference on Machine Learning, PMLR 202, pp. 19274-19286, 2023. https://proceedings.
+mlr.press/v202/leviathan23a.html
+[2] C. Chen, S. Borgeaud, G. Irving, J.-B. Lespiau, L. Sifre, and J. Jumper, “Accelerating Large Language Model De-
+coding with Speculative Sampling,” arXiv:2302.01318, 2023. https://arxiv.org/abs/2302.01318
+[3] Hugging Face, “Faster Assisted Generation with Dynamic Speculation,” official engineering article, 8 October 2024,
+accessed 30 November 2026. https://huggingface.co/blog/dynamic_speculation_lookahead
+[4] K. Huang, X. Guo, and M. Wang, “SpecDec++: Boosting Speculative Decoding via Adaptive Candidate Lengths,”
+arXiv:2405.19715, 2024; later published at COLM 2025. https://arxiv.org/abs/2405.19715
+[5] Y. Hou et al., “BanditSpec: Adaptive Speculative Decoding via Bandit Algorithms,” in Proceedings of the 42nd
+International Conference on Machine Learning, PMLR 267, 2025. https://proceedings.mlr.press/v267/hou25h.html
+[6] R. Li, Z. Zhang, L. Zhang, H. Wang, X. Fu, and Z. Lai, “Nightjar: Dynamic Adaptive Speculative Decoding for
+Large Language Models Serving,” Journal of Systems Architecture, article 103889, 2026. https://doi.org/10.1016/j.
+sysarc.2026.103889
+[7] J. Zhang et al., “Learning to Draft: Adaptive Speculative Decoding with Reinforcement Learning,” International
+Conference on Learning Representations, 2026. https://arxiv.org/abs/2603.01639
+[8] Z. Chen et al., “Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding,” arXiv:2402.12374, 2024.
+https://arxiv.org/abs/2402.12374
+[9] PyTorch, “Numerical Accuracy,” PyTorch 2.8 documentation, accessed 30 November 2026. https://docs.pytorch.org/
+docs/2.8/notes/numerical_accuracy.html
+[10] PyTorch, “CUDA Semantics: Asynchronous Execution,” PyTorch 2.8 documentation, accessed 6 December 2026.
+https://docs.pytorch.org/docs/2.8/notes/cuda.html#asynchronous-execution
+[11] NIST/SEMATECH, “Randomized Block Designs,” e-Handbook of Statistical Methods, Section 5.3.3.2, accessed 6
+December 2026. https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm
+[12] T. Kalibera and R. Jones, “Rigorous Benchmarking in Reasonable Time,” Proceedings of ISMM 2013, pp. 63-74,
+2013. https://doi.org/10.1145/2491894.2464160
+[13] NVIDIA, “Floating Point and IEEE 754,” CUDA 12.6 documentation, accessed 6 December 2026. https://docs.
+nvidia.com/cuda/archive/12.6.0/floating-point/index.html
+[14] NVIDIA, “__half,” CUDA Math API archived documentation, accessed 6 December 2026. https://docs.nvidia.com/
+cuda/archive/12.5.1/cuda-math-api/struct____half.html
+[15] T. Kassis, V. Agarwal, Y. He, D. Patel, and A. M. Brueckner, “Scientific Agent Skills: A Library of Procedural
+Knowledge for Research Agents,” arXiv:2609.00065, 2026. https://doi.org/10.48550/arXiv.2609.00065
+12

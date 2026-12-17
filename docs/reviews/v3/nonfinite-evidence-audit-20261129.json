@@ -1,0 +1,43 @@
+{
+  "sha256": "99218fc794c56c5a295e8d83e1c1b04825fa925a2ff0301499c743d5b2f9f4ce",
+  "passed": false,
+  "all_initial_logits_finite": false,
+  "prompts": [
+    {
+      "text": "The capital of France is",
+      "models": [
+        {
+          "model": "target",
+          "finite": 251520,
+          "total": 251520,
+          "all_finite": true
+        },
+        {
+          "model": "draft",
+          "finite": 0,
+          "total": 251520,
+          "all_finite": false
+        }
+      ]
+    },
+    {
+      "text": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "models": [
+        {
+          "model": "target",
+          "finite": 0,
+          "total": 1056384,
+          "all_finite": false
+        },
+        {
+          "model": "draft",
+          "finite": 0,
+          "total": 1056384,
+          "all_finite": false
+        }
+      ]
+    }
+  ],
+  "controlled_generation_executed": false,
+  "code_hash": "51248ec250b1bdadbb927df2009441899eeb388f6f2162f9ac44852e122783aa"
+}

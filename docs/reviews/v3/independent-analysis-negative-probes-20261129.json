@@ -1,0 +1,18 @@
+{
+  "scope": "C independent negative guard probes, synthetic fixtures only; no performance",
+  "validation_sha256": "2d90aa7e5adbf3ab97bc0503c59176814a3fc3ec55dbb01b65f9fa1f1f845128",
+  "cases": [
+    {
+      "case": "negative_calibration_cost",
+      "actual": "rejected",
+      "reason": "ValueError('Invalid calibration cost')",
+      "audit_preserved": true
+    },
+    {
+      "case": "truncated_failure_file",
+      "actual": "rejected",
+      "reason": "ValueError('Incomplete/failed run: only failure audit is valid, no performance plots')",
+      "audit_preserved": true
+    }
+  ]
+}

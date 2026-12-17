@@ -1,0 +1,8 @@
+{
+  "installed_sha256": "ad3b5de0d62b19d2b3251686c3ee66d8bcd855d2f931b724f0c033c9b6c42eea",
+  "fixed_saved_sha256": "105b1b2dc605d574d585e3de3fbbb12964bc56731d4c920ccf422a1c9c361e89",
+  "exact_bytes_equal": false,
+  "difference": "one trailing blank line in saved evidence",
+  "strip_trailing_newlines_equal": true,
+  "ast_equal": true
+}

@@ -1,0 +1,265 @@
+[
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "doctor",
+      "--out",
+      "evidence/runtime/doctor-01"
+    ],
+    "seconds": 0.3873048999812454,
+    "ended_utc": "2026-11-28T02:16:38.384152+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "doctor",
+      "--out",
+      "evidence/verification/doctor-02"
+    ],
+    "seconds": 0.2428774000145495,
+    "ended_utc": "2026-11-28T02:18:21.140177+00:00"
+  },
+  {
+    "argv": [
+      "scripts/verify_gpu_loader.py"
+    ],
+    "seconds": 1.5074637999059632,
+    "ended_utc": "2026-11-28T02:22:47.229805+00:00",
+    "scope": "tiny GPU correctness"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "smoke",
+      "--out",
+      "evidence/verification/missing-weights-01"
+    ],
+    "seconds": 2.8760842999909073,
+    "ended_utc": "2026-11-28T02:23:57.567890+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "doctor",
+      "--out",
+      "evidence/runtime/setup-20261129T130541846589Z/doctor"
+    ],
+    "seconds": 0.4447010000003502,
+    "ended_utc": "2026-11-29T13:05:49.617981+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "smoke",
+      "--out",
+      "evidence/runtime/setup-20261129T130541846589Z/smoke"
+    ],
+    "seconds": 19.58217179996427,
+    "ended_utc": "2026-11-29T13:06:09.748948+00:00"
+  },
+  {
+    "argv": [
+      "scripts/diagnose_frozen_numerics.py"
+    ],
+    "seconds": 13.183153300080448,
+    "ended_utc": "2026-11-29T13:09:04.846514+00:00",
+    "scope": "non-pilot numerical diagnostic"
+  },
+  {
+    "argv": [
+      "scripts/diagnose_attention.py"
+    ],
+    "seconds": 10.647779299994,
+    "scope": "non-pilot attention instrumentation",
+    "ended_utc": "2026-11-29T13:11:15.065508+00:00"
+  },
+  {
+    "argv": [
+      "scripts/verify_fused_attention.py"
+    ],
+    "seconds": 8.369542500004172,
+    "scope": "non-pilot fused operator correctness",
+    "ended_utc": "2026-11-29T13:15:09.738464+00:00"
+  },
+  {
+    "argv": [
+      "scripts/verify_repaired_model.py"
+    ],
+    "seconds": 21.05987440003082,
+    "scope": "non-pilot repaired model correctness",
+    "ended_utc": "2026-11-29T15:46:30.736793+00:00"
+  },
+  {
+    "argv": [
+      "scripts/verify_repaired_model.py"
+    ],
+    "seconds": 20.6744425999932,
+    "scope": "non-pilot repaired model correctness",
+    "ended_utc": "2026-11-29T15:47:49.170785+00:00"
+  },
+  {
+    "argv": [
+      "scripts/diagnose_repaired_attention.py"
+    ],
+    "seconds": 7.218557099928148,
+    "scope": "non-pilot attention instrumentation",
+    "ended_utc": "2026-11-29T15:49:27.234666+00:00"
+  },
+  {
+    "argv": [
+      "scripts/verify_fp32_attention.py"
+    ],
+    "seconds": 0.4565238000359386,
+    "scope": "mixed attention operator correctness",
+    "ended_utc": "2026-11-29T15:53:37.268087+00:00"
+  },
+  {
+    "argv": [
+      "scripts/verify_fp32_attention.py"
+    ],
+    "seconds": 0.4706024000188336,
+    "scope": "mixed attention operator correctness",
+    "ended_utc": "2026-11-29T15:54:18.448994+00:00"
+  },
+  {
+    "argv": [
+      "scripts/verify_repaired_model.py"
+    ],
+    "seconds": 21.30195329990238,
+    "scope": "non-pilot repaired model correctness",
+    "ended_utc": "2026-11-29T15:55:07.214338+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "smoke",
+      "--out",
+      "evidence/verification/cli-v35-smoke-20261129"
+    ],
+    "seconds": 15.751887200050987,
+    "ended_utc": "2026-11-29T15:56:15.906950+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "calibrate",
+      "--out",
+      "results/pilot-v35-calibration-01"
+    ],
+    "seconds": 33.44347379996907,
+    "ended_utc": "2026-11-29T15:59:45.178527+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "run",
+      "--policy",
+      "results/pilot-v35-calibration-01/policy.json",
+      "--out",
+      "results/pilot-v35-observation-01"
+    ],
+    "seconds": 20.69335640000645,
+    "ended_utc": "2026-11-29T16:03:02.963573+00:00"
+  },
+  {
+    "argv": [
+      "scripts\\diagnose_pilot_mismatch.py"
+    ],
+    "seconds": 13.5116801999975,
+    "scope": "exposed first-observation correctness diagnostic only",
+    "ended_utc": "2026-11-29T16:04:22.899047+00:00"
+  },
+  {
+    "argv": [
+      "scripts\\diagnose_v36_shape_cache.py"
+    ],
+    "seconds": 10.82691890001297,
+    "scope": "v3.6 pre-protocol shape-vs-cache diagnostic (exposed O-S-P1 only)",
+    "ended_utc": "2026-11-29T16:29:44.770252+00:00"
+  },
+  {
+    "argv": [
+      "scripts\\diagnose_v36_shape_cache.py"
+    ],
+    "seconds": 10.450915700057521,
+    "scope": "v3.6 pre-protocol shape-vs-cache diagnostic (exposed O-S-P1 only)",
+    "ended_utc": "2026-11-29T16:30:10.083888+00:00"
+  },
+  {
+    "argv": [
+      "scripts\\diagnose_v36_shape_cache.py"
+    ],
+    "seconds": 11.776211600052193,
+    "scope": "v3.6 pre-protocol shape-vs-cache diagnostic (exposed O-S-P1 only)",
+    "ended_utc": "2026-11-29T16:30:34.080762+00:00"
+  },
+  {
+    "argv": [
+      "scripts\\diagnose_v36_fp32_feasibility.py"
+    ],
+    "seconds": 14.707803199999034,
+    "scope": "v3.6 FP32 feasibility (exposed O-S-P1 only)",
+    "ended_utc": "2026-11-29T16:31:46.804347+00:00"
+  },
+  {
+    "argv": [
+      "scripts\\verify_v36_regression.py",
+      "evidence/verification/v36-regression-red-01"
+    ],
+    "seconds": 14.557015100028366,
+    "scope": "v3.6 regression (exposed O-S-P1 only)",
+    "ended_utc": "2026-11-29T16:33:23.171943+00:00"
+  },
+  {
+    "argv": [
+      "scripts\\verify_v36_regression.py",
+      "evidence/verification/v36-regression-green-01"
+    ],
+    "seconds": 16.036719599971548,
+    "scope": "v3.6 regression (exposed O-S-P1 only)",
+    "ended_utc": "2026-11-29T16:33:54.298483+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "smoke",
+      "--out",
+      "evidence/verification/smoke-v36-02"
+    ],
+    "seconds": 14.664124500006437,
+    "ended_utc": "2026-11-29T16:34:30.417204+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "calibrate",
+      "--out",
+      "results/pilot-v36-calibration-01"
+    ],
+    "seconds": 32.06581269996241,
+    "ended_utc": "2026-11-29T16:35:21.584751+00:00"
+  },
+  {
+    "argv": [
+      "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+      "run",
+      "--policy",
+      "results/pilot-v36-calibration-01/policy.json",
+      "--out",
+      "results/pilot-v36-observation-01"
+    ],
+    "seconds": 97.94487479992677,
+    "ended_utc": "2026-11-29T16:37:05.278107+00:00"
+  },
+  {
+    "argv": [
+      "scripts\run.ps1",
+      "smoke",
+      "--out",
+      "evidence/verification/smoke-v36-01"
+    ],
+    "seconds": 20.0,
+    "scope": "ESTIMATED upper bound: aborted by PowerShell wrapper stderr handling; process did not write its own ledger entry",
+    "ended_utc": "2026-11-29T16:40:33.239056+00:00"
+  }
+]

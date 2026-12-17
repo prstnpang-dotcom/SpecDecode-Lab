@@ -1,0 +1,47 @@
+{
+  "code_hash": "d1e5a48f402d954f00633e60d5d9ff1522fdfd9d918c7cd4173766d833986908",
+  "checks": [
+    {
+      "command": [
+        "D:\\AI-Projects\\SpecDecode-Lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_core_stdlib.py",
+        "-v"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "D:\\AI-Projects\\SpecDecode-Lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "specdecode_lab",
+        "--help"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "D:\\AI-Projects\\SpecDecode-Lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "specdecode_lab",
+        "not-a-command",
+        "--out",
+        "never-created"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "scope": "CPU only; CUDA/model correctness blocked until environment ready"
+}

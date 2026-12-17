@@ -1,0 +1,95 @@
+{
+  "scope": "exploratory 4 calibration + 8 distinct observation sources; no performance seen",
+  "frozen_utc": "2026-11-29T15:57:07.529100+00:00",
+  "files": [
+    {
+      "path": "data\\manifest.json",
+      "sha256": "ec51cac37d983b0e2af9bbb65b4368d3e092248db965b60bbf6af28a60ebe7fd"
+    },
+    {
+      "path": "docs\\plans\\2026-11-28-contribution-plan-v3.md",
+      "sha256": "85fd95607bd400b36bb90e134b79b7665e96067bb03d07d5b452cf46e2bee156"
+    },
+    {
+      "path": "docs\\plans\\2026-11-28-protocol-v3.1-execution.md",
+      "sha256": "439c5a4fe7975a9a62b3d8a3c9dbe1b712d68b28391d50b4e93257e394eb068b"
+    },
+    {
+      "path": "docs\\plans\\2026-11-28-protocol-v3.2-runtime.md",
+      "sha256": "655a4b5db8e2cd72a4b4c60b9ee8ecbb6cd5ae15869a87f97c7a78e20e5ac52f"
+    },
+    {
+      "path": "docs\\plans\\2026-11-29-protocol-v3.3-accounting.md",
+      "sha256": "9c0883dcd65bc34fd9b4291e3a06ecd63ded77143fe0f7e5af71c1080c2c618c"
+    },
+    {
+      "path": "docs\\plans\\2026-11-29-protocol-v3.4-numerical-repair.md",
+      "sha256": "a8fdb5f8edf6b1068cadb2db2d9b62a05dd1a90b3b6e68ed217e2f8ca3160b19"
+    },
+    {
+      "path": "docs\\plans\\2026-11-29-protocol-v3.5-mixed-attention.md",
+      "sha256": "cd3d30f803e6327666140da80e56249c9243a71bf86878c920c0bb5cf12ea733"
+    },
+    {
+      "path": "evidence\\runtime\\model-verification.json",
+      "sha256": "fe4b42f719324888fa4263e38b83f96d5ad089c250ca4bc46fd4057a5d774e21"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "sha256": "ddc415e76fe31fc7c8c9719bc7dd60d5fe1d89b038fc89c6abd291f3a10a3b97"
+    },
+    {
+      "path": "scripts\\analyze_pilot.py",
+      "sha256": "aa874f111870f0a5bf506e44799c6ba2dad203122d2ba5eb271c71dc04451b78"
+    },
+    {
+      "path": "scripts\\run.ps1",
+      "sha256": "040043d7da9645c408bcf01ee3ce6a91c2690dcea47097abf8456716cec79d57"
+    },
+    {
+      "path": "scripts\\validate_pilot.py",
+      "sha256": "f0a441b8637a89f42a12fdf412de39717c47f2453cb74a6840a9896b581fa742"
+    },
+    {
+      "path": "scripts\\verify_analysis_guards.py",
+      "sha256": "a79113b7f8e5f7e266f9662e97ee63a52e83c11485f820fb60a71e581a87aa81"
+    },
+    {
+      "path": "src\\specdecode_lab\\__init__.py",
+      "sha256": "5e8a22a222a5449e104408d3b1fdb32804d0760a75140b1aec05bf47472231e0"
+    },
+    {
+      "path": "src\\specdecode_lab\\__main__.py",
+      "sha256": "5fa3384d2fa770e05364470d74cb1a3dd7e52398cdc6387a6899eb0d35670dc7"
+    },
+    {
+      "path": "src\\specdecode_lab\\attention.py",
+      "sha256": "36f89d7dd8abe4f4272105dabc3d6e7c3014ac471df5e880060404fe28dbc765"
+    },
+    {
+      "path": "src\\specdecode_lab\\attention_fp32.py",
+      "sha256": "48e432d7aced3efc45475bd887ef4f1b2eca6f3fd70427cc6b5c6076b874fed1"
+    },
+    {
+      "path": "src\\specdecode_lab\\numerics.py",
+      "sha256": "20b445202569097b01b4299c28a3cd139618fa79808ca823cae6b0df653da067"
+    },
+    {
+      "path": "src\\specdecode_lab\\policy.py",
+      "sha256": "b3b9a9cfe908d7ab07863c3107f1a7229132bd00af71409c6d559493fa840d8b"
+    },
+    {
+      "path": "src\\specdecode_lab\\runner.py",
+      "sha256": "9db302c5be837a2da298c45ca60ea397b369a30bf994f3e9ccdcbedf3fcc3b25"
+    },
+    {
+      "path": "tests\\test_core_stdlib.py",
+      "sha256": "1d11a8ea0819bda9b3ee61db4060490c0979ffe57a5f805eef5924f517acb446"
+    },
+    {
+      "path": "tests\\test_policy.py",
+      "sha256": "cf5af75a09e008b22bf6cca72dd21ee69b5e1690124ab785deb51949950c3961"
+    }
+  ],
+  "config_sha256": "c769aea116550bdf669652bb576575101e95ecaed07da2fa0ec5100262ff57a1"
+}

@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-11-28 Asia/Shanghai",
+  "scope": "documentation, local links and reviewed snapshot hashes only",
+  "markdown_files_checked": 12,
+  "missing_local_links": [],
+  "review_hash_checks": [
+    {
+      "path": "docs/plans/2026-11-28-tonight-plan.md",
+      "matches_review": true
+    },
+    {
+      "path": "docs/plans/2026-11-28-specdecode-plan.md",
+      "matches_review": true
+    },
+    {
+      "path": "docs/research/experiment-protocol.md",
+      "matches_review": true
+    },
+    {
+      "path": "docs/research/learning-route.md",
+      "matches_review": true
+    },
+    {
+      "path": "docs/research/literature-audit.md",
+      "matches_review": true
+    },
+    {
+      "path": "docs/research/implementation-audit.md",
+      "matches_review": true
+    },
+    {
+      "path": "docs/reviews/author-response-v1.md",
+      "matches_review": true
+    },
+    {
+      "path": "evidence/environment/project-location.json",
+      "matches_review": true
+    }
+  ],
+  "review_passed": true,
+  "runtime_checks": "not executed"
+}

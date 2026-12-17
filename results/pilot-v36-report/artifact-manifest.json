@@ -1,0 +1,34 @@
+{
+  "scope": "v3.6 report; numbers read from evidence",
+  "inputs": {
+    "evidence\\verification\\v36-shape-cache-20261129T163022304419Z\\result.json": "85e0e11e8baa55a217310bc2a09b611ebc1e28714f0a54f8633eac5e4ccf6183",
+    "evidence\\verification\\v36-fp32-feasibility-20261129T163132096599Z\\result.json": "0547d8a3d33ef525f8534fff5fae90680273645074cb551d84dee0759aab2f92",
+    "results\\pilot-v36-analysis-01\\summary.json": "3b81bda4506bcc54dccd73117c067da1c15b32778988e8403f4fe841630fe971",
+    "results\\pilot-v36-observation-01\\runs.jsonl": "1efa50a468af071fa1ebb2a3c5b22ec51a138088dbae9aa51e6b9b10d8de24cf",
+    "results\\pilot-v36-calibration-01\\policy.json": "519a1a3816528be3b9bed795624dd157aafcdde5f1a572dfd742fbb992a9b008",
+    "results\\pilot-v35-failure-report\\figure-1-logit-diagnostic.png": "421f63aa345963d7606b86013eaad523205e6983b02b580930c9739aeb344518"
+  },
+  "generator_sha256": "4cecc773025a3f68fba3f3380613e0250b8012f22c0ffe6dd84f4752af3ae34f",
+  "artifacts": [
+    {
+      "path": "docs\\manuscript\\engineering-case-study-en.md",
+      "sha256": "8e1e2f83fcb183f0f0aace4f44732ae54ef9ed2eeed844abc4df0b885493390f"
+    },
+    {
+      "path": "docs\\manuscript\\engineering-case-study-zh.md",
+      "sha256": "2039125f52b858d76097972f3541efa4fcd3ea0dcd0fe24057d1010cff52081d"
+    },
+    {
+      "path": "output\\pdf\\specdecode-engineering-case-study-en.pdf",
+      "sha256": "616c2dc3d4c3241b12e1d5d3be2fc161cd2ed0a6246026f761ab1d67065c35d6"
+    },
+    {
+      "path": "output\\pdf\\specdecode-engineering-case-study-zh.pdf",
+      "sha256": "1ee4e72910b553348bedf680e46f601498bc0cacd9fd7c588f827ca65c1acec8"
+    },
+    {
+      "path": "results\\pilot-v36-report\\figure-2-source-ratios.png",
+      "sha256": "c37ca3dd956986b2599ad02427515e4ca41039e1664b5663f35eded067cdc38c"
+    }
+  ]
+}

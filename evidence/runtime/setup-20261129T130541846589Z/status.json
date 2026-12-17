@@ -1,0 +1,42 @@
+{
+  "status": "ready for independent C gate2; not approved for performance",
+  "steps": [
+    {
+      "command": [
+        "D:\\AI-Projects\\SpecDecode-Lab\\.venv\\Scripts\\python.exe",
+        "scripts/verify_cpu.py",
+        "evidence/runtime/setup-20261129T130541846589Z/cpu"
+      ],
+      "exit_code": 0,
+      "log": "evidence\\runtime\\setup-20261129T130541846589Z\\step-0.log"
+    },
+    {
+      "command": [
+        "D:\\AI-Projects\\SpecDecode-Lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "specdecode_lab",
+        "doctor",
+        "--out",
+        "evidence/runtime/setup-20261129T130541846589Z/doctor"
+      ],
+      "exit_code": 0,
+      "log": "evidence\\runtime\\setup-20261129T130541846589Z\\step-1.log"
+    },
+    {
+      "command": [
+        "D:\\AI-Projects\\SpecDecode-Lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "specdecode_lab",
+        "smoke",
+        "--out",
+        "evidence/runtime/setup-20261129T130541846589Z/smoke"
+      ],
+      "exit_code": 0,
+      "log": "evidence\\runtime\\setup-20261129T130541846589Z\\step-2.log"
+    }
+  ],
+  "finished_utc": "2026-11-29T13:06:11.122003+00:00",
+  "attempt": "evidence\\runtime\\setup-20261129T130541846589Z",
+  "elapsed_seconds": 29.281000000075437,
+  "pid": 15796
+}

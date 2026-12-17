@@ -1,0 +1,42 @@
+[
+  {
+    "path": "src/specdecode_lab/runner.py",
+    "sha256": "e46ab5f1ea7dcb3af2296ae7e8523ada0c879a0c92eca8273d3dbf1aabbe3b0b"
+  },
+  {
+    "path": "src/specdecode_lab/__main__.py",
+    "sha256": "83a4be66a2f482187a0a422f87edc98fbb9240a04642d567d5dc92b2826a8063"
+  },
+  {
+    "path": "src/specdecode_lab/policy.py",
+    "sha256": "b3b9a9cfe908d7ab07863c3107f1a7229132bd00af71409c6d559493fa840d8b"
+  },
+  {
+    "path": "scripts/verify_hf_tiny.py",
+    "sha256": "46f52f65f6896af70cec6c8cf6587739e8c047688d3b366a8dd1ded737a05e4c"
+  },
+  {
+    "path": "tests/test_core_stdlib.py",
+    "sha256": "1d11a8ea0819bda9b3ee61db4060490c0979ffe57a5f805eef5924f517acb446"
+  },
+  {
+    "path": "data/manifest.json",
+    "sha256": "ec51cac37d983b0e2af9bbb65b4368d3e092248db965b60bbf6af28a60ebe7fd"
+  },
+  {
+    "path": "evidence/runtime/doctor-01/doctor.json",
+    "sha256": "b6f126947003eeeafb738467596df86baa59572959695689b4b4850a2f7845bb"
+  },
+  {
+    "path": "evidence/verification/tiny-hf/result.json",
+    "sha256": "814df0d63903cb6f6f06c3adb39372367a5ffd033f2e8de667a0832de137da3b"
+  },
+  {
+    "path": "evidence/verification/skill-proof.json",
+    "sha256": "84d27f561a72d2f0a73c2180833398cc1bfd0f9f9d3b34512238988c1165b8fd"
+  },
+  {
+    "path": "evidence/runtime/torch-local-copy-manifest.json",
+    "sha256": "b4be77d55497f99ff86b1b20087e52e7557892e6fe4240fa4ef78d6149188521"
+  }
+]

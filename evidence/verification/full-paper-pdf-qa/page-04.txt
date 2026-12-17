@@ -1,0 +1,52 @@
+3. System Design
+3.1 Compared methods
+Table 1 defines the five methods. AR runs the target without an assistant. Fixed k4 uses a constant four-token draft
+budget and disables the confidence early-stop threshold. HF dynamic uses the pinned Transformers assisted-generation
+path and its configured confidence behavior. GLOBAL and BUCKET are request-level selectors between AR and fixed
+k4; they do not alter draft length inside a request. GLOBAL uses all four calibration sources. BUCKET uses separate
+short and long groups, but reuses the same calibration model calls.
+Table 1: Compared decoding methods and their interpretation.
+Method Runtime action Role in the study
+AR Target-only greedy decoding Correctness and latency reference
+Fixed k4 Constant four-token draft blocks with target verification Prespecified fixed baseline, not a development-selected
+best k
+HF dynamic Native assisted generation with confidence-controlled
+drafting
+Strong existing dynamic baseline
+GLOBAL Select AR or fixed k4 once per request from pooled cali-
+bration
+Tests whether calibration justifies speculation at all
+BUCKET Select AR or fixed k4 once per request using the 32/96-
+token bucket
+Tests the incremental value of a length feature over
+GLOBAL
+3.2 Conservative calibration rule
+GLOBAL and BUCKET use cost per generated token from calibration. Fixed k4 is selected only if the pooled and
+repeat-specific comparisons clear a prespecified 5% improvement rule with consistent source signs. Ranking reversal
+or insufficient evidence marks the policy uncertain and defaults to AR. The 5% value is an engineering safeguard, not a
+confidence level or statistical-significance threshold. Observation data are not used to change the rule, bucket boundary,
+or fixed k.
+For calibration group 𝐺, method 𝑚, repeat 𝑟, measured generation time 𝑡𝑖𝑚𝑟 and output count 𝑛𝑖𝑚𝑟, define
+𝑐𝐺𝑚𝑟 =
+∑𝑖∈𝐺 𝑡𝑖𝑚𝑟
+∑𝑖∈𝐺 𝑛𝑖𝑚𝑟
+, 𝑐𝐺𝑚,pool =
+∑𝑟,𝑖∈𝐺 𝑡𝑖𝑚𝑟
+∑𝑟,𝑖∈𝐺 𝑛𝑖𝑚𝑟
+. (5)
+The cost has units seconds/token. GLOBAL uses all four sources; BUCKET uses two per length group. The implemen-
+tation checks 𝑐𝐺,𝑘4,𝑟 ≤ 0.95𝑐𝐺,𝐴𝑅,𝑟 for both repeats and for the pool, and rejects confidence if any source reverses
+the sign of its AR-minus-k4 token cost across repeats. Failure of this joint engineering rule selects AR with uncer‐
+tain=true. This label encodes the rule outcome, not a posterior probability or a confidence interval. Missing or invalid
+data fail validation before policy fitting.
+The acquisition cost is retained separately from model loading and warmup. For a baseline with an estimated per-request
+saving delta, descriptive payback divides the applicable upfront cost by delta; Section 6.5 distinguishes acquisition, fitting
+and inclusive accounting. When delta is non-positive, payback does not exist in the observed data. When savings are
+unstable or their uncertainty includes zero, a finite upper payback bound is not established.
+3.3 Correctness and failure contract
+Each observation source is executed as a block containing all five methods and two technical repeats in interleaved
+order. A block is accepted only if every row has finite raw logits, a valid binary attention mask, no runtime error, and
+identical output token IDs. Any mismatch stops the run and prevents the analyzer from producing a performance ranking
+or performance plot. Configuration load errors, missing rows, duplicate keys, changed input lengths, non-finite costs,
+corrupted JSONL, invalid guards, and unreconstructable policies are also rejected by the analysis guard suite.
+4

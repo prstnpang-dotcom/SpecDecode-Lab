@@ -1,0 +1,44 @@
+To understand the weighting exactly, rewrite (6) as
+𝑅𝑚 = ∑
+𝑖
+𝑤𝑖𝑚𝑠𝑖𝑚, 𝑤𝑖𝑚 = ℓ𝑖𝑚 ∑𝑗 ℓ𝑗𝑚 , ∑ 𝑖 𝑤𝑖𝑚 = 1. (8)
+𝑅𝑚 describes the elapsed-time ratio for completing one representative request from each source. As a weighted mean of
+relative effects, it assigns greater weight to sources that take longer under method 𝑚. 𝑀𝑚 instead gives every source ratio
+weight 1/𝑛. Under hypothetical random source sampling these target a ratio of expected latencies and an expected latency
+ratio, respectively; here they summarize only the fixed eight-source workload. Equation (8) holds without stochastic
+noise. Opposite directions are therefore not, by themselves, evidence of measurement noise.
+4.4 Replication, variability, and inference
+The source prompt is the unit for describing workload diversity; all methods share that source and its target continuation.
+Repeating its timing does not add a new input. Method comparisons are paired within source, while the two technical
+repeats probe execution variability. Blocking/interleaving helps control nuisance drift [11], but neither it nor a larger row
+count converts synthetic convenience prompts into a representative deployment sample. Benchmarking methodology
+likewise distinguishes repetition at different levels of execution [12]. We did not replicate independent sessions or devices.
+For direct repeatability evidence we compute
+𝑉𝑖𝑚 = max𝑟 𝐿𝑖𝑚𝑟 − min𝑟 𝐿𝑖𝑚𝑟 ℓ𝑖𝑚 , 𝑑(𝑏,𝑚) 𝑖𝑟 = 𝐿𝑖𝑏𝑟 − 𝐿𝑖𝑚𝑟, ̂𝛿𝑏,𝑚 = 1 𝑛 ∑ 𝑖 1 2 2 ∑ 𝑟=1 𝑑(𝑏,𝑚) 𝑖𝑟 . (9)
+𝑉𝑖𝑚 is a relative two-run range, not a coefficient of variation or confidence interval. Positive 𝑑 favors method 𝑚 against
+baseline 𝑏. A within-source sign reversal across repeats is evidence of an unstable measured comparison on that source.
+Variation in 𝑠𝑖𝑚 across different prompts is source-level heterogeneity, which may contain measurement variation but
+cannot be decomposed causally with this design. A useful policy must predict advantageous actions from permissible
+calibration information and save time after selection overhead; neither heterogeneity nor noise alone establishes that
+ability.
+No confidence interval, significance test, equivalence test, or bootstrap interval is calculated in this revision. Small 𝑛
+does not make every interval mathematically impossible, but the selected synthetic sources, only two repeats, absent in-
+dependent sessions, and exposed diagnostic source do not support a population-level coverage claim. A source bootstrap
+would resample these eight particular sources, not repair representativeness or exposure. Such calculations would require
+an explicitly stated inferential target and assumptions; they are deferred rather than presented as completed verification.
+5. Numerical Correctness Case Study
+5.1 The stopped FP16 run
+The initial v3.5 protocol kept model weights and KV cache in FP16 while computing attention scores and softmax in
+FP32 after stock eager FP16 attention produced non-finite behavior. Calibration completed, but the first observation
+block failed. AR, GLOBAL, BUCKET, and HF dynamic produced the same 32-token continuation for O-S-P1; fixed k4
+differed at the twelfth generated token, choosing token 7016 where AR chose 1469. Both paths had finite logits. The run
+stopped after five executed rows, leaving 75 planned rows unexecuted.
+The analyzer retained the failure and refused to create a speed ranking. This distinction matters: identical EOS tokens can
+arise from a shared numerical failure, while finite logits can still lead to a different argmax. Neither condition substitutes
+for an exact output comparison.
+5.2 Same-prefix diagnosis
+At the disputed 43-token prefix, the recorded FP16 AR path assigned 13.9921875 to both candidates and selected the
+lower index, 1469. The fixed-k4 verification path assigned 14.0000000 to token 7016 and 13.9921875 to token 1469, a
+difference of one FP16 spacing at that magnitude. Replaying the recorded target-call sequences reproduced the candidate
+values stored in the original top-five records.
+6

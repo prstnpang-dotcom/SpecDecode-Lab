@@ -1,0 +1,405 @@
+{
+  "scope": "CPU random tiny GPTNeoX semantic diagnostics; not frozen Pythia correctness/capacity/performance",
+  "torch": "2.8.0+cu126",
+  "transformers": "5.24.1",
+  "cases": [
+    {
+      "case": "same-fixed",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 4,
+          "candidate_ids": [
+            36,
+            51,
+            20,
+            39
+          ],
+          "accepted": 4,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 2,
+          "candidate_ids": [
+            17,
+            20
+          ],
+          "accepted": 2,
+          "threshold_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "different-fixed",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 4,
+          "candidate_ids": [
+            6,
+            15,
+            25,
+            31
+          ],
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 4,
+          "candidate_ids": [
+            3,
+            25,
+            52,
+            6
+          ],
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 4,
+          "candidate_ids": [
+            39,
+            32,
+            56,
+            15
+          ],
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 4,
+          "candidate_ids": [
+            52,
+            6,
+            15,
+            25
+          ],
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 3,
+          "candidate_ids": [
+            32,
+            56,
+            15
+          ],
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 2,
+          "candidate_ids": [
+            21,
+            1
+          ],
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            37
+          ],
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 0,
+          "candidate_ids": [],
+          "accepted": 0,
+          "threshold_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "different-native-dynamic",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            6
+          ],
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            3
+          ],
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            39
+          ],
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            52
+          ],
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            32
+          ],
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            21
+          ],
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "candidate_ids": [
+            37
+          ],
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 0,
+          "candidate_ids": [],
+          "accepted": 0,
+          "threshold_before": 0.4
+        }
+      ]
+    },
+    {
+      "case": "remaining-one",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 0,
+          "candidate_ids": [],
+          "accepted": 0,
+          "threshold_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "forced-eos",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          63
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          63
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 0,
+          "candidate_ids": [],
+          "accepted": 0,
+          "threshold_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "accepted-candidate-eos",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          63
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          63
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 2,
+          "candidate_ids": [
+            36,
+            63
+          ],
+          "accepted": 1,
+          "threshold_before": 0.0
+        }
+      ]
+    }
+  ],
+  "controlled_native_roc": {
+    "controlled_probabilities": [
+      0.1,
+      0.2,
+      0.8,
+      0.9,
+      0.3,
+      0.7
+    ],
+    "controlled_labels": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "before": 0.4,
+    "after": 0.7,
+    "synced": true
+  },
+  "checks": {
+    "all_ids_equal": true,
+    "all_accept_observed": true,
+    "rejection_observed": true,
+    "forced_eos": true,
+    "roc_updates": true,
+    "eos_inside_candidate": true
+  },
+  "passed": true
+}

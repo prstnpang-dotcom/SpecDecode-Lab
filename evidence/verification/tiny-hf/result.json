@@ -1,0 +1,298 @@
+{
+  "scope": "CPU random tiny GPTNeoX semantic diagnostics; not frozen Pythia correctness/capacity/performance",
+  "torch": "2.8.0+cu126",
+  "transformers": "5.24.1",
+  "cases": [
+    {
+      "case": "same-fixed",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 4,
+          "accepted": 4,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 2,
+          "accepted": 2,
+          "threshold_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "different-fixed",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 4,
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 4,
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 4,
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 4,
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 3,
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 2,
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.0
+        },
+        {
+          "draft_tokens": 0,
+          "accepted": 0,
+          "threshold_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "different-native-dynamic",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36,
+          51,
+          20,
+          39,
+          53,
+          17,
+          20,
+          39
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 1,
+          "accepted": 0,
+          "threshold_before": 0.4
+        },
+        {
+          "draft_tokens": 0,
+          "accepted": 0,
+          "threshold_before": 0.4
+        }
+      ]
+    },
+    {
+      "case": "remaining-one",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          36
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 0,
+          "accepted": 0,
+          "threshold_before": 0.0
+        }
+      ]
+    },
+    {
+      "case": "forced-eos",
+      "expected_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          63
+        ]
+      ],
+      "actual_ids": [
+        [
+          1,
+          3,
+          5,
+          7,
+          63
+        ]
+      ],
+      "correct": true,
+      "trace": [
+        {
+          "draft_tokens": 0,
+          "accepted": 0,
+          "threshold_before": 0.0
+        }
+      ]
+    }
+  ],
+  "controlled_native_roc": {
+    "controlled_probabilities": [
+      0.1,
+      0.2,
+      0.8,
+      0.9,
+      0.3,
+      0.7
+    ],
+    "controlled_labels": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "before": 0.4,
+    "after": 0.7,
+    "synced": true
+  },
+  "checks": {
+    "all_ids_equal": true,
+    "all_accept_observed": true,
+    "rejection_observed": true,
+    "forced_eos": true,
+    "roc_updates": true
+  },
+  "passed": true
+}

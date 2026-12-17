@@ -1,0 +1,56 @@
+{
+  "http_prefix_bytes": 188743680,
+  "first_and_last_1MiB_range_checks": true,
+  "assumption": "HF HTTP sequential write at frozen revision; complete file SHA remains required",
+  "xet_21033_byte_fragment_reused": false,
+  "parts": [
+    {
+      "part": 0,
+      "bytes": 188743680,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\huggingface\\hub\\models--EleutherAI--pythia-1.4b\\blobs\\ad4388632e922d0c58c23cb315292d516deb70af0573f9c1543ce84158bff59c.5a1801d3.incomplete",
+      "sha256": "e096d23fbedac0e1b1ff414e489cb03e4a1cf93099a8898249819c3361774ac5"
+    },
+    {
+      "part": 1,
+      "bytes": 9961472,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\model-parts\\pythia-1.4b\\1-0.tail",
+      "sha256": "b70d94b162e047830216b0a09fb370311b02284ed6c0a2f989b12bd0393132bd"
+    },
+    {
+      "part": 2,
+      "bytes": 14192640,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\model-parts\\pythia-1.4b\\2-0.tail",
+      "sha256": "39d3ef48743fe854ebbe7f2900c67d2433a754cc5e6f5e2217242c6d3ce8d744"
+    },
+    {
+      "part": 3,
+      "bytes": 11079680,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\model-parts\\pythia-1.4b\\3-0.tail",
+      "sha256": "fc738f62910fff6ba7a6350e0e799d5c84aaaebba2d9de1ebb00f67c323dd60f"
+    },
+    {
+      "part": 4,
+      "bytes": 10289152,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\model-parts\\pythia-1.4b\\4-0.tail",
+      "sha256": "eb25a363901a7799e2511356f700707bd86d948d268e29051966b7074487ac67"
+    },
+    {
+      "part": 5,
+      "bytes": 10276864,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\model-parts\\pythia-1.4b\\5-0.tail",
+      "sha256": "bbd59ee986f55bac9e2951bb005da448473245e0710ac2fbb24cd607004670c0"
+    },
+    {
+      "part": 6,
+      "bytes": 9981952,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\model-parts\\pythia-1.4b\\6-0.tail",
+      "sha256": "7d7e1661c35982af1453266d63bbce3359d6b2c1a3a0a44c5f98370efe767b59"
+    },
+    {
+      "part": 7,
+      "bytes": 10498048,
+      "source": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\model-parts\\pythia-1.4b\\7-0.tail",
+      "sha256": "3acded24502e0255b3e63a93391b1f843f0848a7fd2d10b56e47de7789af8177"
+    }
+  ]
+}

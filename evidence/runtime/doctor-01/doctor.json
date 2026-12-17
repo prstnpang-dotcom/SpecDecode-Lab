@@ -1,0 +1,23 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 5890 MiB, 572.16, 54, 5.28 W, 1890 MHz",
+  "cuda": true,
+  "matrix": [
+    [
+      7.0,
+      10.0
+    ],
+    [
+      15.0,
+      22.0
+    ]
+  ],
+  "correct": true,
+  "ram_total": 16844877824,
+  "ram_available": 2334466048,
+  "disk_free": 271530381312,
+  "versions": {
+    "torch": "2.8.0+cu126",
+    "transformers": "5.24.1",
+    "scikit-learn": "1.9.1"
+  }
+}

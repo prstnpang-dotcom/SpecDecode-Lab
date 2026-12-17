@@ -1,0 +1,48 @@
+We address three research questions. RQ1 asks whether fixed k4 or the native Hugging Face dynamic assistant reduces
+synchronized warm-generation latency relative to AR in this frozen FP32 setting. RQ2 asks whether a length-conditioned
+BUCKET policy provides any incremental benefit over GLOBAL when both reuse the same calibration calls. RQ3 asks
+what a real greedy-output disagreement reveals about finite-precision correctness and the design of performance gates.
+The study is exploratory: its statistical units are eight synthetic source prompts, not the two timing repeats, and it performs
+no confirmatory inference.
+The study makes four bounded contributions. First, it implements a local doctor/calibrate/run pipeline with frozen model
+revisions, raw JSONL, configuration and data hashes, shared calibration, selector serialization, failure records, and strict
+analysis guards. Second, it compares AR, a prespecified fixed k4 baseline, the native dynamic assistant, GLOBAL, and
+BUCKET while keeping both models resident and charging request-level selection overhead. Third, it retains and diag-
+noses an FP16 exact-ID failure through same-prefix replay and single-factor shape/cache interventions, then evaluates a
+one-change FP32 protocol. Fourth, it reports source-level latency heterogeneity, two aggregation estimands, target-call
+counts, calibration cost, and payback boundaries without converting a negative result into a speed claim.
+v3.5 FP16
+5 / 80 requests
+Exact-ID gate
+first mismatch
+Controlled replay
+shape × cache history
+v3.6 FP32
+new freeze
+Pilot complete
+16 cal. / 80 obs.
+Outcome: tested-request correctness restored; no stable speed-up established
+O-S-P1 was exposed during diagnosis and is reported both included and excluded.
+Figure 1: The study preserved the stopped FP16 run, used its first mismatch only for diagnosis, froze a one-change FP32
+protocol, and completed a new pilot. The result is correctness on the tested FP32 requests without stable evidence of
+acceleration.
+2. Background and Related Work
+2.1 Draft-and-verify decoding
+Leviathan, Kalman, and Matias formalized speculative decoding as a draft-and-verify procedure that can preserve the
+output distribution of a target autoregressive model while exploiting parallel verification [1]. Chen et al. independently
+described speculative sampling with an adjusted rejection step [2]. These results establish the algorithmic basis for
+lossless acceleration, but they do not guarantee that two different finite-precision target-model execution shapes will
+produce bitwise-identical logits or the same greedy argmax on a particular GPU.
+The practical speed condition is a cost balance. Drafting must be sufficiently cheap, enough candidates must be accepted,
+and the target must verify them efficiently enough to offset draft and coordination overhead. For short outputs, there are
+fewer rounds over which to amortize setup and policy costs. This motivates measuring complete synchronized request
+latency rather than treating accepted length as a sufficient performance proxy.
+2.2 Verification rules and the acceptance-cost trade-off
+The following formulas make explicit what verification guarantees and what the cost model assumes. Let ℎ be a com-
+mitted token prefix, 𝑉 the vocabulary, 𝑝𝑖(𝑣) = 𝑝(𝑣 ∣ ℎ, 𝑥<𝑖) the target distribution, and 𝑞𝑖(𝑣) the draft distribution at
+candidate position 𝑖. For random sampling, a proposed 𝑥𝑖 ∼ 𝑞𝑖 is accepted with probability [1, 2]
+𝑎𝑖(𝑥𝑖) = min{1, 𝑝𝑖(𝑥𝑖)/𝑞𝑖(𝑥𝑖)}, 𝑟𝑖(𝑣) = [𝑝𝑖(𝑣) − 𝑞𝑖(𝑣)]+ ∑𝑢∈𝑉 [𝑝𝑖(𝑢) − 𝑞𝑖(𝑢)]+ . (1)
+Here [𝑏]+ = max(𝑏, 0) and 𝑟𝑖 is used only after rejection; the denominator is positive whenever rejection has posi-
+tive probability. The accepted probability mass for token 𝑣 is min(𝑝𝑖(𝑣), 𝑞𝑖(𝑣)). Rejection has total probability 𝑍𝑖 =
+∑𝑣[𝑝𝑖(𝑣) − 𝑞𝑖(𝑣)]+, so correction contributes 𝑍𝑖𝑟𝑖(𝑣) = [𝑝𝑖(𝑣) − 𝑞𝑖(𝑣)]+. Their sum is 𝑝𝑖(𝑣). This establishes the one-position distribution identity; applying it at successive committed prefixes yields the algorithmic guarantee. It does
+2

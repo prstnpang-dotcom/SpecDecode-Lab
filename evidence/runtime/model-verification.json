@@ -1,0 +1,18 @@
+[
+  {
+    "model": "EleutherAI/pythia-1.4b",
+    "revision": "fedc38a16eea3bd36a96b906d78d11d2ce18ed79",
+    "path": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\huggingface\\hub\\models--EleutherAI--pythia-1.4b\\snapshots\\fedc38a16eea3bd36a96b906d78d11d2ce18ed79",
+    "weight_sha256": "ad4388632e922d0c58c23cb315292d516deb70af0573f9c1543ce84158bff59c",
+    "bytes": 2930002184,
+    "transport": "official HF resolve HTTP206 ranges after hub transport stalls"
+  },
+  {
+    "model": "EleutherAI/pythia-160m",
+    "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+    "path": "D:\\AI-Projects\\SpecDecode-Lab\\.cache\\huggingface\\hub\\models--EleutherAI--pythia-160m\\snapshots\\50f5173d932e8e61f858120bcb800b97af589f46",
+    "weight_sha256": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270",
+    "bytes": 374998696,
+    "transport": "official HF resolve HTTP206 ranges after hub transport stalls"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "evidence\\verification\\acceptance-gpu-smoke-c-20261130\\doctor-stderr.log",
+    "sha256": "ae0f0163e8fae6209099b0572e03a7ff3e6997ac82cb5fab38ed8bc1777e83eb"
+  },
+  {
+    "path": "evidence\\verification\\acceptance-gpu-smoke-c-20261130\\doctor-stdout.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "evidence\\verification\\acceptance-gpu-smoke-c-20261130\\execution-status.json",
+    "sha256": "aee8507dfdd24ebb4401331f37de7e21d0654b9d500ee502974ed7aa705286a6"
+  },
+  {
+    "path": "evidence\\verification\\acceptance-gpu-smoke-c-20261130\\resource-before.json",
+    "sha256": "21c0755e61a8912f53a12e7059a9ceb9508ce95a24fda01a524871029fd2f921"
+  },
+  {
+    "path": "evidence\\verification\\acceptance-gpu-smoke-c-20261130\\snapshot-before.json",
+    "sha256": "4b4624f754e961c9fb1e83a96940d5487eee7e2ae2def4a9fbf02a4751bde1d5"
+  }
+]

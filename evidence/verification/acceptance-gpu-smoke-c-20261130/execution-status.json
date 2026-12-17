@@ -1,0 +1,25 @@
+{
+  "scope": "C independent GPU doctor + frozen-model smoke only; no pilot or performance",
+  "started_utc": "2026-11-29T20:10:36.825436+00:00",
+  "expected_code_hash": "2b65c52ed061e9b0fe801cfae13a8a3eb4dbc27767f5ff8b3336ccd68eb42703",
+  "commands": [
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-File",
+        "D:\\AI-Projects\\SpecDecode-Lab\\scripts\\run.ps1",
+        "doctor",
+        "--out",
+        "evidence\\verification\\acceptance-gpu-smoke-c-20261130\\doctor"
+      ],
+      "exit_code": 1,
+      "wall_seconds": 0.24533429997973144
+    }
+  ],
+  "budget_before_seconds": 454.8538255998865,
+  "passed": false,
+  "error": "AssertionError('doctor failed; stop without retry')",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\docs\\reviews\\v3\\run_acceptance_gpu_smoke_c.py\", line 28, in <module>\n    assert p.returncode==0,f'{name} failed; stop without retry'\nAssertionError: doctor failed; stop without retry\n",
+  "ended_utc": "2026-11-29T20:10:37.126443+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "calibration": {
+    "run_directory": "D:\\AI-Projects\\SpecDecode-Lab\\results\\pilot-v36-calibration-01",
+    "planned_requests": 16,
+    "recorded_requests": 16,
+    "recorded_failed_requests": 0,
+    "unrecorded_planned_requests": 0,
+    "parse_errors": [],
+    "failure_files": {},
+    "completion_marker": true,
+    "scope": "Failure accounting includes stopped/startup runs; no performance estimate for incomplete or incorrect runs."
+  },
+  "observation": {
+    "run_directory": "D:\\AI-Projects\\SpecDecode-Lab\\results\\pilot-v36-observation-01",
+    "planned_requests": 80,
+    "recorded_requests": 80,
+    "recorded_failed_requests": 0,
+    "unrecorded_planned_requests": 0,
+    "parse_errors": [],
+    "failure_files": {},
+    "completion_marker": true,
+    "scope": "Failure accounting includes stopped/startup runs; no performance estimate for incomplete or incorrect runs."
+  },
+  "status": "all provenance, membership, correctness and policy reconstruction checks passed",
+  "manifest_sha256": "ec51cac37d983b0e2af9bbb65b4368d3e092248db965b60bbf6af28a60ebe7fd"
+}

@@ -1,0 +1,46 @@
+{
+  "code_sha256": "f3d57b04e00cbf8c597ecb4d52d29023062b0641144a5989fb56dda0a4a76e4a",
+  "code_unchanged_during_probe": true,
+  "type": "CPU synthetic reviewer probes; no GPU or empirical performance",
+  "cases": [
+    {
+      "case": "nan_time",
+      "raised": true,
+      "error": "ValueError('invalid calibration pair')"
+    },
+    {
+      "case": "unexpected_repeat",
+      "raised": true,
+      "error": "ValueError('unexpected calibration membership')"
+    },
+    {
+      "case": "source_tie_then_gain",
+      "raised": false,
+      "GLOBAL": {
+        "selected": "AR",
+        "uncertain": true,
+        "rank_reversal": true,
+        "costs_by_repeat_and_pooled": [
+          {
+            "AR": 0.5,
+            "FIXED_K4": 0.42500000000000004
+          },
+          {
+            "AR": 0.5,
+            "FIXED_K4": 0.4
+          },
+          {
+            "AR": 0.5,
+            "FIXED_K4": 0.41250000000000003
+          }
+        ],
+        "source_ids": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      }
+    }
+  ]
+}

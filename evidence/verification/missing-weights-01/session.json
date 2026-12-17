@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-11-28T02:23:54.690722+00:00",
+  "argv": [
+    "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+    "smoke",
+    "--out",
+    "evidence/verification/missing-weights-01"
+  ],
+  "code_hash": "51248ec250b1bdadbb927df2009441899eeb388f6f2162f9ac44852e122783aa",
+  "status": "started"
+}

@@ -1,0 +1,44 @@
+4. Experimental Protocol
+4.1 Hardware, software, and models
+Experiments ran locally on an NVIDIA GeForce RTX 4060 Laptop GPU with 8,188 MiB reported memory and compute
+capability 8.9. The frozen environment used driver 572.16, PyTorch 2.8.0+cu126, Transformers 5.24.1, and Accelerate
+1.16.0. Pythia-1.4B at revision fedc38a16eea3bd36a96b906d78d11d2ce18ed79 was the target; Pythia-160M at revi-
+sion 50f5173d932e8e61f858120bcb800b97af589f46 was the draft. Weight files, tokenizer vocabulary, code, protocol,
+and input manifest were hash-bound in the freeze.
+Protocol v3.6 used FP32 weights, KV cache, attention, and activations for both models and all methods, with TF32
+disabled. Batch size was one and decoding was greedy. Inputs contained 32 or 96 tokens, and generation used at most
+32 new tokens. Peak allocated GPU memory during the bounded FP32 feasibility check was approximately 5.93 GiB.
+4.2 Data and experimental units
+The calibration set contained four AI-authored synthetic sources: two short and two long. The observation set contained
+eight different synthetic sources: four short and four long. They were not deployment traffic and were not sampled from
+a defined population. Each source was run twice per method. The source is the descriptive statistical unit; the two runs
+measure timing repeatability and are not treated as independent texts. No formal confidence interval or hypothesis test
+is reported.
+O-S-P1, the first short observation source, was exposed by the v3.5 failure. It remained in the prespecified v3.6 obser-
+vation set for protocol comparability, but it is not a fresh holdout. The paper therefore reports core fixed-k4 and HF
+summaries both with all eight sources and with O-S-P1 excluded.
+4.3 Timing and aggregation
+The primary latency is synchronized warm generation plus request-level selector time. It includes prefill within gener-
+ation, runtime numerical guards, and the final CUDA synchronization. It excludes model loading, tokenization, input
+transfer, configuration reset, external telemetry calls, and output conversion, so it is not end-to-end service latency or an
+uninstrumented kernel benchmark. Both target and draft models remain resident for all methods. Within each source and
+method, the two repeats are summarized by their median.
+Two descriptive aggregations are reported. The ratio of mean source latencies is the mean AR source latency divided by
+the mean method source latency. The mean of source ratios first computes AR latency divided by method latency for
+each source and then averages those eight ratios. These estimands answer different questions and need not agree because
+latency ratios are nonlinear.
+For source 𝑖 = 1, … , 𝑛 (𝑛 = 8), method 𝑚, and repeat 𝑟 = 1, 2, let 𝐿𝑖𝑚𝑟 be recorded warm-generation seconds plus
+selector seconds, ℓ𝑖𝑚 = median𝑟 𝐿𝑖𝑚𝑟, and 𝑁𝑖𝑚𝑟 the output token count (32 throughout this observation run). With
+two repeats this median equals their arithmetic mean; it has no outlier robustness beyond averaging two measurements.
+CUDA synchronization brackets generation to avoid measuring only asynchronous launch time [10]. The implemented
+estimators are
+̄𝐿𝑚 = 1 𝑛 ∑ 𝑖 ℓ𝑖𝑚, 𝑄𝑚 = ∑𝑖,𝑟 𝑁𝑖𝑚𝑟 ∑𝑖,𝑟 𝐿𝑖𝑚𝑟 , 𝑠𝑖𝑚 = ℓ𝑖,𝐴𝑅 ℓ𝑖𝑚 , 𝑅𝑚 = ̄𝐿𝐴𝑅 ̄𝐿𝑚 , 𝑀𝑚 = 1 𝑛 ∑ 𝑖 𝑠𝑖𝑚. (6)
+𝑄𝑚 is total generated tokens divided by total timed seconds, not concurrent serving throughput or the arithmetic mean
+of per-request throughput. Here, balanced two-repeat measurements and constant output lengths imply 𝑄𝑚 = (𝑛 ×
+32)/ ∑𝑖 ℓ𝑖𝑚 = 32/ ̄𝐿𝑚, hence 𝑄𝑚/𝑄𝐴𝑅 = 𝑅𝑚. This source-median equivalence need not hold with more repeats, missing rows or different output lengths. A speed ratio 𝑠 corresponds to fractional latency saving 1 − 1/𝑠, not 𝑠 − 1.
+Two further descriptive measures are the source degradation fraction 𝐷𝑚 and worst latency increase 𝑊𝑚:
+𝐷𝑚 = 1 𝑛 ∑ 𝑖 1{𝑠𝑖𝑚 < 1}, 𝑊𝑚 = max 𝑖 ( 1 𝑠𝑖𝑚 − 1) . (7)
+The runtime failure fraction is executed rows with an error divided by all executed rows; correctness mismatches are
+reported separately and stop performance analysis. Unexecuted rows after a stop are not successes or additional failure
+trials.
+5

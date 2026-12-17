@@ -1,0 +1,46 @@
+[
+  {
+    "path": "src\\specdecode_lab\\attention.py",
+    "sha256": "36f89d7dd8abe4f4272105dabc3d6e7c3014ac471df5e880060404fe28dbc765"
+  },
+  {
+    "path": "src\\specdecode_lab\\attention_fp32.py",
+    "sha256": "c5411cb9e352773eeda8fe50df5e96e61bea249b61fa2e87dd5ad6ef2f1262a3"
+  },
+  {
+    "path": "src\\specdecode_lab\\numerics.py",
+    "sha256": "20b445202569097b01b4299c28a3cd139618fa79808ca823cae6b0df653da067"
+  },
+  {
+    "path": "src\\specdecode_lab\\policy.py",
+    "sha256": "b3b9a9cfe908d7ab07863c3107f1a7229132bd00af71409c6d559493fa840d8b"
+  },
+  {
+    "path": "src\\specdecode_lab\\runner.py",
+    "sha256": "5a4b3528963fc0c2c1a9cbca98a67e6f441202f469390f96405360dc0fcba3a2"
+  },
+  {
+    "path": "src\\specdecode_lab\\__init__.py",
+    "sha256": "5e8a22a222a5449e104408d3b1fdb32804d0760a75140b1aec05bf47472231e0"
+  },
+  {
+    "path": "src\\specdecode_lab\\__main__.py",
+    "sha256": "5fa3384d2fa770e05364470d74cb1a3dd7e52398cdc6387a6899eb0d35670dc7"
+  },
+  {
+    "path": "data\\manifest.json",
+    "sha256": "ec51cac37d983b0e2af9bbb65b4368d3e092248db965b60bbf6af28a60ebe7fd"
+  },
+  {
+    "path": "requirements-lock.txt",
+    "sha256": "ddc415e76fe31fc7c8c9719bc7dd60d5fe1d89b038fc89c6abd291f3a10a3b97"
+  },
+  {
+    "path": "scripts\\run.ps1",
+    "sha256": "040043d7da9645c408bcf01ee3ce6a91c2690dcea47097abf8456716cec79d57"
+  },
+  {
+    "path": "docs\\plans\\2026-11-30-protocol-v3.6-fp32.md",
+    "sha256": "727cf16e226efdb702c2e935561faa3d67a67429439e61ef652573fd8b583d51"
+  }
+]

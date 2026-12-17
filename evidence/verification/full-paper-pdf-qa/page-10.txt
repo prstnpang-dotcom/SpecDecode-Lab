@@ -1,0 +1,60 @@
+8 9 10 11 12 13 14 15
+Target forward calls per source (median)
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+1.8AR latency / method latency
+O-S-P1
+O-S-C1
+O-S-F1
+O-S-P2
+O-L-P1
+O-L-C1
+O-L-F1
+O-L-P2
+Fixed k4
+4 6 8 10 12 14 16
+Target forward calls per source (median)
+O-S-P1
+O-S-C1
+O-S-F1
+O-S-P2
+O-L-P1
+O-L-C1
+O-L-F1
+O-L-P2
+HF dynamic
+Figure 4: Fewer target forward calls were associated with better latency ratios, but target-call reduction alone did not
+determine wall-clock benefit. Drafting and verification overhead remained material.
+Because GLOBAL and BUCKET selected AR on every observation row, this pilot contains no demonstrated speculative-
+selector gain to amortize. GLOBAL versus AR showed a positive paired point estimate of only 0.000959 seconds per
+request, which would imply approximately 17,916 requests to repay acquisition plus policy fitting/bookkeeping or 20,664
+under the inclusive cost. Only three of eight sources had positive savings, and no finite uncertainty bound was established.
+BUCKET versus AR had negative mean savings and therefore no observed payback. These numbers combine measured
+timing variation, control-path overhead and calibration accounting under an all-AR policy; they are not evidence that
+calibration pays.
+The saved analyzer uses 𝐶𝐴𝑅,𝐺𝐿𝑂𝐵𝐴𝐿 = 17.174573999946 s for acquisition plus policy fitting/bookkeeping,
+slightly above acquisition alone (17.174483499955 s). Substituting ̂𝛿 = 0.000958631237 s/request into (12) yields
+17915.725 requests, rounded upward to 17,916. Including warmup and recorded deployment bookkeeping gives
+𝐶 = 19.809069499956 s and 20,664 requests. BUCKET has ̂𝛿 = −0.002995449984 s/request. BUCKET versus
+GLOBAL has mean saving −0.003954081221 s/request, with shared acquisition cancelled. These point calculations
+have no validated payback interval; the tiny positive GLOBAL estimate cannot establish an all-AR controller benefit.
+Acquisition is an outer wall-clock measurement: the 16 timed generations sum to 15.505621900 s, while acquisition is
+17.174483500 s. The 1.668861600 s difference includes telemetry, setup, checking and logging; it is not an estimate of
+draft-model cost. Inclusive cost also includes the recorded benchmark warmups, including HF dynamic, and serialization.
+It is an experiment-accounting scenario, not a measured minimum production setup cost; model loading and tokenization
+are excluded.
+7. Discussion
+7.1 Correctness is part of performance engineering
+The v3.5 failure shows why lossless decoding must be verified at the realized numerical level. Algorithmic verification
+can be correct while distinct finite-precision target executions choose different greedy tokens at a near-tie. Relaxing the
+equality criterion after observing the mismatch would have changed the research question. Retaining the stopped run and
+freezing a one-change protocol made the later performance comparison interpretable.
+The FP32 revision restored exact agreement on the tested requests, but it also changed the system being benchmarked.
+FP32 doubles bytes per stored weight or KV-cache element relative to FP16 and can shift the balance between drafting
+and verification; actual memory traffic was not profiled. The v3.6 latency results therefore cannot be used as a proxy for
+a correct FP16 implementation. The repair prioritised a trustworthy pilot over the most deployment-relevant precision.
+10

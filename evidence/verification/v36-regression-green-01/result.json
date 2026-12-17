@@ -1,0 +1,249 @@
+{
+  "scope": "v3.6 regression, exposed O-S-P1 only",
+  "passed": true,
+  "config": {
+    "models": [
+      [
+        "EleutherAI/pythia-1.4b",
+        "fedc38a16eea3bd36a96b906d78d11d2ce18ed79"
+      ],
+      [
+        "EleutherAI/pythia-160m",
+        "50f5173d932e8e61f858120bcb800b97af589f46"
+      ]
+    ],
+    "torch": "2.8.0+cu126",
+    "transformers": "5.24.1",
+    "dtype": "float32",
+    "protocol": "v3.6",
+    "attention": "repaired_eager_fp32_scores_binary_mask",
+    "batch": 1,
+    "do_sample": false,
+    "max_new_tokens": 32,
+    "eos": 0,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "capability": [
+      8,
+      9
+    ],
+    "driver": "572.16",
+    "code_hash": "2b65c52ed061e9b0fe801cfae13a8a3eb4dbc27767f5ff8b3336ccd68eb42703",
+    "tokenizer_vocab_hash": "23b67c08a5f80b6336a6ec4c199516003fa1a3012d2c4463499b3eb74cdea014",
+    "cuda_matmul_allow_tf32": false,
+    "deterministic_algorithms": false,
+    "loading_device_map": {
+      "": "cuda:0"
+    },
+    "accelerate": "1.16.0",
+    "parameter_placement": [
+      {
+        "cuda:0/torch.float32": 1414647808
+      },
+      {
+        "cuda:0/torch.float32": 162322944
+      }
+    ],
+    "weight_sha256": [
+      "ad4388632e922d0c58c23cb315292d516deb70af0573f9c1543ce84158bff59c",
+      "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+    ],
+    "attention_backend": {
+      "id": "gpt_neox_eager_fp32_scores_binary_mask_v2",
+      "sha256": "c5411cb9e352773eeda8fe50df5e96e61bea249b61fa2e87dd5ad6ef2f1262a3",
+      "score_dtype": "float32",
+      "weights_kv_dtype": "float32"
+    },
+    "numerical_guard": {
+      "id": "raw_logits_finite_binary_mask_gpu_flags_v2",
+      "sha256": "20b445202569097b01b4299c28a3cd139618fa79808ca823cae6b0df653da067"
+    },
+    "min_new_tokens": 0
+  },
+  "rows": [
+    {
+      "method": "AR",
+      "output_ids": [
+        6194,
+        4817,
+        949,
+        253,
+        4660,
+        15,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        7016,
+        937,
+        703,
+        753,
+        15,
+        346,
+        42,
+        1353,
+        417,
+        2119,
+        309,
+        476,
+        1056,
+        352,
+        449,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        2119
+      ],
+      "error": null,
+      "raw_logits_all_finite": true,
+      "binary_attention_mask_valid": true,
+      "forward_counts": {
+        "target": 32,
+        "draft": 0
+      }
+    },
+    {
+      "method": "FIXED_K4",
+      "output_ids": [
+        6194,
+        4817,
+        949,
+        253,
+        4660,
+        15,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        7016,
+        937,
+        703,
+        753,
+        15,
+        346,
+        42,
+        1353,
+        417,
+        2119,
+        309,
+        476,
+        1056,
+        352,
+        449,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        2119
+      ],
+      "error": null,
+      "raw_logits_all_finite": true,
+      "binary_attention_mask_valid": true,
+      "forward_counts": {
+        "target": 9,
+        "draft": 34
+      }
+    },
+    {
+      "method": "HF_DYNAMIC",
+      "output_ids": [
+        6194,
+        4817,
+        949,
+        253,
+        4660,
+        15,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        7016,
+        937,
+        703,
+        753,
+        15,
+        346,
+        42,
+        1353,
+        417,
+        2119,
+        309,
+        476,
+        1056,
+        352,
+        449,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        2119
+      ],
+      "error": null,
+      "raw_logits_all_finite": true,
+      "binary_attention_mask_valid": true,
+      "forward_counts": {
+        "target": 10,
+        "draft": 44
+      }
+    },
+    {
+      "method": "AR",
+      "output_ids": [
+        6194,
+        4817,
+        949,
+        253,
+        4660,
+        15,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        7016,
+        937,
+        703,
+        753,
+        15,
+        346,
+        42,
+        1353,
+        417,
+        2119,
+        309,
+        476,
+        1056,
+        352,
+        449,
+        187,
+        187,
+        3,
+        42,
+        1353,
+        2119
+      ],
+      "error": null,
+      "raw_logits_all_finite": true,
+      "binary_attention_mask_valid": true,
+      "forward_counts": {
+        "target": 32,
+        "draft": 0
+      }
+    }
+  ],
+  "checks": {
+    "all_parameters_float32": true,
+    "config_dtype_float32": true,
+    "no_errors": true,
+    "finite_and_mask_valid": true,
+    "identical_ids": true
+  },
+  "script_sha256": "1b5ee005b4c678f611b6fdaba69a58a44ccb668cf80db171faf9bc7945d158b4",
+  "code_hash": "2b65c52ed061e9b0fe801cfae13a8a3eb4dbc27767f5ff8b3336ccd68eb42703"
+}

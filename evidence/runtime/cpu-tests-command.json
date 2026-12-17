@@ -1,0 +1,5 @@
+{
+  "scope": "CPU policy only; no GPU correctness evidence",
+  "exit_code": 0,
+  "command": "project venv python -m unittest discover -s tests -p test_core_stdlib.py -v"
+}

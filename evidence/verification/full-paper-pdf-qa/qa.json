@@ -1,0 +1,103 @@
+{
+  "pdf": "output\\pdf\\specdecode-full-paper-en.pdf",
+  "sha256": "6dbf29d00505b2e23dc8e38904860386186c69a59cd67d50f702ae639d829a90",
+  "page_count": 12,
+  "pages": [
+    {
+      "page": 1,
+      "characters": 4355,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-01.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-01.txt"
+    },
+    {
+      "page": 2,
+      "characters": 4014,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-02.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-02.txt"
+    },
+    {
+      "page": 3,
+      "characters": 4245,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-03.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-03.txt"
+    },
+    {
+      "page": 4,
+      "characters": 3514,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-04.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-04.txt"
+    },
+    {
+      "page": 5,
+      "characters": 4104,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-05.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-05.txt"
+    },
+    {
+      "page": 6,
+      "characters": 3986,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-06.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-06.txt"
+    },
+    {
+      "page": 7,
+      "characters": 3209,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-07.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-07.txt"
+    },
+    {
+      "page": 8,
+      "characters": 4201,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-08.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-08.txt"
+    },
+    {
+      "page": 9,
+      "characters": 2208,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-09.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-09.txt"
+    },
+    {
+      "page": 10,
+      "characters": 3359,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-10.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-10.txt"
+    },
+    {
+      "page": 11,
+      "characters": 4895,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-11.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-11.txt"
+    },
+    {
+      "page": 12,
+      "characters": 4432,
+      "replacement_characters": 0,
+      "png": "evidence\\verification\\full-paper-pdf-qa\\page-12.png",
+      "text": "evidence\\verification\\full-paper-pdf-qa\\page-12.txt"
+    }
+  ],
+  "contact_sheet": "evidence\\verification\\full-paper-pdf-qa\\contact-sheet.png",
+  "visual_review": "passed",
+  "review_date": "2026-12-06",
+  "review_scope": "Root agent inspected all 12 final rendered page images at full-page resolution after the final manuscript rebuild; no GPU/model rerun.",
+  "visual_checks": {
+    "pages_inspected": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "equations_1_to_12": "Legible fractions, summation limits, cases, inequalities, hats, tildes, subscripts, superscripts, ULP powers and right-side numbering; no clipping or overlap.",
+    "figures_1_to_4": "Original figures retained; captions, axes, units, ratio direction and source labels legible.",
+    "tables_1_to_3": "Manual layout retained; captions attached to tables; aligned headings and numerical columns.",
+    "typography_and_pagination": "Consistent fonts and hierarchy, continuous page numbers, readable references; no orphan headings, missing glyphs or cut-off text.",
+    "build_log": "No Overfull, missing characters, undefined controls or fatal errors; two nonfatal Underfull table-cell spacing warnings inspected."
+  }
+}

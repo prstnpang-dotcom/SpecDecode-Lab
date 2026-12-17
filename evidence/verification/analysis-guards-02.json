@@ -1,0 +1,103 @@
+{
+  "scope": "temporary synthetic validation fixtures only; no performance plots or empirical claims",
+  "cases": [
+    {
+      "case": "valid",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    {
+      "case": "wrong_manifest_hash",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "bad_output_count",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_metadata",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "missing_observation",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "unreconstructable_policy",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_calibration_ids",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "changed_input_length",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "failed_calibration",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "duplicate_observation",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "malformed_jsonl",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "negative_cost",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "nonfinite_fit",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "cost_metadata_mismatch",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "acquisition_below_requests",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    },
+    {
+      "case": "truncated_failure_file",
+      "expected": "rejected",
+      "actual": "rejected",
+      "passed": true
+    }
+  ],
+  "validation_sha256": "2d90aa7e5adbf3ab97bc0503c59176814a3fc3ec55dbb01b65f9fa1f1f845128",
+  "passed": true
+}

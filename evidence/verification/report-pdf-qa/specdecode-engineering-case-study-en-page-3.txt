@@ -1,0 +1,35 @@
+SpecDecode-Lab v3.6 | Exploratory pilot | Correctness restored; no speed-up established 3
+v3.6 protocol and result
+4. Single change, new freeze
+v3.6 was written before any v3.6 calibration or observation. It changes one thing: both models, for all five
+methods, run with FP32 weights, KV cache and activations, TF32 disabled; the attention backend is
+unchanged and is now FP32 throughout. Models, inputs, k=4, HF dynamic settings, selector rules, thresholds,
+seeds, token limits, exact-ID gate, finite/mask guards and stop rules are unchanged. A regression check on
+O-S-P1 failed under the frozen v3.5 code (exit 1) and passed under v3.6 (exit 0). CPU checks and a non-pilot
+smoke test (8-token and 1-token equality, controlled EOS, expected failure, recovery, configuration reset)
+passed. The freeze was recorded before calibration. Peak GPU memory was about 5.9 GB of 8 GB. O-S-P1
+had been exposed and is reported both included and excluded.
+5. Correctness and timing
+Calibration completed 16/16 calls with exact agreement; GLOBAL and both BUCKET groups selected AR with
+uncertain flags (calibration acquisition 17.17 s). Observation completed 80/80 requests with no errors, finite
+logits and valid masks on every row, and identical token IDs across five methods and two repeats for all eight
+sources. Under FP32 the reference output for O-S-P1 now has 7016 at the twelfth token. Exact agreement on
+these eight sources is evidence, not a general proof of equivalence.
+Method Ratio of mean
+latencies
+Mean of source
+ratios
+Range over
+sources
+Slower sources Excl. O-S-P1 (two
+ways)
+FIXED_K4 1.011 1.076 0.74–1.43 3/8 0.990 / 1.060
+HF_DYNAMIC 0.990 1.119 0.54–1.70 3/8 0.984 / 1.131
+GLOBAL 1.001 1.001 0.99–1.02 5/8 1.001 / 1.001
+BUCKET 0.997 0.997 0.99–1.01 7/8 0.996 / 0.996
+Table 2. Latency is synchronized warm generation plus selector time (excluding loading and tokenization), median of two repeats per
+source; ratios above 1 favor the method. GLOBAL and BUCKET ran AR on every request, so their ratios are AR-versus-AR noise, not
+evidence of selector parity.
+Figure 2. Points are sources, not repeated timings. Median target forward calls per source for fixed k4 (AR uses 32): O-S-P1 9, O-S-C1
+13, O-S-F1 8, O-S-P2 11, O-L-P1 14, O-L-C1 8, O-L-F1 8, O-L-P2 15. Sources with fewer verification calls, meaning more accepted draft
+tokens, tend to favor speculation.

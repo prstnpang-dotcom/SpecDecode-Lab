@@ -1,0 +1,26 @@
+[
+  {
+    "path": "docs\\plans\\2026-11-28-tonight-plan.md",
+    "sha256": "327f97c63c46f3890571867d2df1a1b39d2255d085295e5a1ec29812688b4824"
+  },
+  {
+    "path": "docs\\plans\\2026-11-28-specdecode-plan.md",
+    "sha256": "8ff1c27d110783a91152ce2887a6814e034fcdf24c84d1ea7dba13a33243926d"
+  },
+  {
+    "path": "docs\\research\\experiment-protocol.md",
+    "sha256": "c5481d975268c780d175237b00b80cd4d08fc5e29a7dceeb980e294e78004499"
+  },
+  {
+    "path": "docs\\research\\learning-route.md",
+    "sha256": "fc368ed9925fdcefd5031d69325485e36ad2459eb9702608cd55838e7437e135"
+  },
+  {
+    "path": "docs\\research\\literature-audit.md",
+    "sha256": "e39aa191a67837c7cb635f4bd0d0c339360bb5f2fe921ad22adacfe01667721e"
+  },
+  {
+    "path": "docs\\research\\implementation-audit.md",
+    "sha256": "5c5fbdf23317d300c0c6be304f901b79fa91843cb2e2d188bec7f1a96374b066"
+  }
+]

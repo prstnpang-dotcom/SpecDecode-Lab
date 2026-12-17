@@ -1,0 +1,22 @@
+[
+  {
+    "path": "docs/plans/2026-11-28-contribution-plan-v3.md",
+    "sha256": "85fd95607bd400b36bb90e134b79b7665e96067bb03d07d5b452cf46e2bee156"
+  },
+  {
+    "path": "docs/plans/2026-11-28-protocol-v3.1-execution.md",
+    "sha256": "439c5a4fe7975a9a62b3d8a3c9dbe1b712d68b28391d50b4e93257e394eb068b"
+  },
+  {
+    "path": "docs/research/experiment-protocol.md",
+    "sha256": "2fa7b26d8af64b258cb4eebb009945ae7db9b5a937cf4db3d4779b6f14d949e4"
+  },
+  {
+    "path": "evidence/upstream/candidate_generator.py",
+    "sha256": "105b1b2dc605d574d585e3de3fbbb12964bc56731d4c920ccf422a1c9c361e89"
+  },
+  {
+    "path": "evidence/upstream/pythia-manifest.json",
+    "sha256": "adfb7cecbf549ec110e96234b67bc1acb32196c580cea313d3b87093f1a02b9f"
+  }
+]

@@ -1,0 +1,48 @@
+7.2 Acceptance and target-call counts are necessary but insufficient
+Sources with four to eight target calls generally favored speculation, while sources with fourteen to sixteen often did
+not. This is consistent with the basic mechanism: accepted drafts reduce serial target evaluations. Yet the scatter is
+not a deterministic curve. The draft model still runs autoregressively, the target verifies variable blocks, and cache
+manipulation and framework bookkeeping consume time. A controller optimized only for accepted length can therefore
+choose a configuration that reduces target calls without minimizing the complete request latency.
+7.3 Why the calibrated selectors did nothing
+The calibration sources made fixed k4 more expensive than AR in pooled, short, and long summaries, so the conservative
+rule returned AR. This is a valid negative result rather than a failed controller execution. BUCKET had no opportunity to
+improve over GLOBAL because both selected the same action. Creating a difference by changing the bucket boundary
+or threshold after observing results would confound exploration with evaluation.
+7.4 Aggregation choice is a substantive decision
+The ratio of means estimates performance for an average source latency under equal source weighting before taking the
+ratio. The mean of ratios treats each source’s relative effect equally, regardless of its absolute latency. When effects vary
+widely, these summaries can disagree. Reporting both, together with all source points, prevents a single headline speedup
+from hiding regressions or overweighting favorable cases.
+Three questions must remain separate. Equation (8) explains aggregation algebra even with noiseless timings. Equation
+(9) measures repeat instability, illustrated by the O-S-C1 sign reversal. Policy value requires a calibrated rule to choose
+useful actions on unseen requests and amortize its own costs. The present policies chose only AR, and no independent
+final holdout was collected. Consequently, this pilot has not established stable deployable gains; it has not proved that
+speculative decoding, input-length features, or calibration can never help.
+8. Limitations and Reproducibility
+The experiment contains eight AI-authored observation sources, two technical repeats per method, one target/draft pair,
+one laptop GPU, batch size one, greedy decoding, and a maximum of 32 new tokens. It has no formal holdout after O-S-P1
+exposure, no random sample from a deployment population, no confidence intervals, no p99 analysis, no concurrency, and
+no real service traffic. Fixed k4 was prespecified for the overnight pilot; it was not the best k selected from a development
+grid. The study therefore cannot establish a general consumer-GPU boundary or compare against the strongest tuned
+fixed-k baseline.
+The FP16 diagnosis isolates the joint importance of query shape and cache history for one prefix, but it does not identify a
+single kernel, prove that prefill length is the cause, or show how often such near-ties occur. FP32 exact agreement across
+the tested requests does not guarantee bitwise agreement for arbitrary inputs. The independent acceptance audit also found
+that invoking the PowerShell wrapper through powershell.exe ‐File mis-parses ‐‐out, although the documented
+direct PowerShell invocation works. This launcher portability issue remains open.
+Reproduction evidence includes frozen code/config/data hashes, exact model revisions and weight hashes, raw calibration
+and observation JSONL, completion records, a strict run audit, analysis-guard fixtures, regression tests, smoke evidence,
+generated-figure scripts, and independent review reports. The project is not yet packaged as an open-source release: it
+lacks a Git history, license, installation metadata, and a final global manifest for the post-report directory.
+9. Contribution and Authorship Boundary
+Speculative decoding, confidence-based dynamic drafting, cost-aware configuration, and fallback to AR are prior ideas
+[1, 3-8]. Our use of FP32 execution is an implementation repair and is not claimed as novel. This project contributes a
+bounded local implementation, a correctness-first protocol, a retained numerical counterexample, controlled diagnostic
+evidence, and an exploratory negative performance result. It does not contribute a new decoding algorithm, a CUDA
+kernel, a proven upstream bug, or a general acceleration result.
+The user set the research objective, hardware and time constraints, comparison framework, truthfulness requirements, and
+independent-review rules. AI agents assisted with code, synthetic inputs, experiment execution, evidence retrieval, re-
+view, analysis, and writing. The user has not yet completed the required hand calculation, parameter-change explanation,
+or raw-log recomputation; personal mastery is therefore not treated as verified authorship of the full implementation.
+11

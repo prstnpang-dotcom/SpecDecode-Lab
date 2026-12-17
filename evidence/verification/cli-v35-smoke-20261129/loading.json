@@ -1,0 +1,28 @@
+{
+  "seconds": 2.8632679999573156,
+  "file_verification_seconds": 2.330904999980703,
+  "cuda_peak_allocated": 3154729984,
+  "cuda_peak_reserved": 3175088128,
+  "host_memory": {
+    "rss": 764530688,
+    "vms": 5855424512,
+    "num_page_faults": 2580295,
+    "peak_wset": 1586167808,
+    "wset": 764530688,
+    "peak_paged_pool": 13653336,
+    "paged_pool": 7932464,
+    "peak_nonpaged_pool": 94736,
+    "nonpaged_pool": 93240,
+    "pagefile": 5855424512,
+    "peak_pagefile": 8443977728,
+    "private": 5855424512
+  },
+  "parameter_placement": [
+    {
+      "cuda:0/torch.float16": 1414647808
+    },
+    {
+      "cuda:0/torch.float16": 162322944
+    }
+  ]
+}

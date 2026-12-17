@@ -1,0 +1,128 @@
+{
+  "scope": "captured same-QKV CPU FP64 reference; not full-model FP64 equivalence or timing",
+  "cases": [
+    {
+      "source": "evidence\\verification\\repaired-attention-diagnostic-20261129T154920016024Z\\first-failure-1-layer-10.pt",
+      "source_sha256": "0a4e95969facba65d19cbb5d3c93fa93602864909aa15bd54911a7da195cb3b2",
+      "shape": "prefill",
+      "query_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "score_fp64_min": -76427.59240436554,
+      "score_fp64_max": 17100.539475393714,
+      "max_score_abs_error": 0.007824132218956947,
+      "max_prob_abs_error": 0.00034207265472563364,
+      "max_output_abs_error": 0.00038382491241484296,
+      "checks": {
+        "scores_close": true,
+        "prob_max_error_le_0_01": true,
+        "output_close": true,
+        "finite": true,
+        "masked_exact_zero": true,
+        "causal_future_perturbation_invariance": true
+      }
+    },
+    {
+      "source": "evidence\\verification\\repaired-attention-diagnostic-20261129T154920016024Z\\first-failure-1-layer-10.pt",
+      "source_sha256": "0a4e95969facba65d19cbb5d3c93fa93602864909aa15bd54911a7da195cb3b2",
+      "shape": "single-query",
+      "query_shape": [
+        1,
+        12,
+        1,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "score_fp64_min": -76427.59240436554,
+      "score_fp64_max": -12040.4618973732,
+      "max_score_abs_error": 0.006883770227432251,
+      "max_prob_abs_error": 0.00023514505328769975,
+      "max_output_abs_error": 0.0003712345369208947,
+      "checks": {
+        "scores_close": true,
+        "prob_max_error_le_0_01": true,
+        "output_close": true,
+        "finite": true,
+        "masked_exact_zero": true
+      }
+    },
+    {
+      "source": "evidence\\verification\\repaired-attention-diagnostic-20261129T154920016024Z\\first-failure-3-layer-10.pt",
+      "source_sha256": "10b673f76e0894d45ac1a68d5bc6b3b14fb6c229928db49600606cfd7eb7d8be",
+      "shape": "prefill",
+      "query_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "score_fp64_min": -110889.79440718889,
+      "score_fp64_max": 72667.40107856691,
+      "max_score_abs_error": 0.03394818305969238,
+      "max_prob_abs_error": 0.0058801263359234135,
+      "max_output_abs_error": 0.004150847347200948,
+      "checks": {
+        "scores_close": true,
+        "prob_max_error_le_0_01": true,
+        "output_close": true,
+        "finite": true,
+        "masked_exact_zero": true,
+        "causal_future_perturbation_invariance": true
+      }
+    },
+    {
+      "source": "evidence\\verification\\repaired-attention-diagnostic-20261129T154920016024Z\\first-failure-3-layer-10.pt",
+      "source_sha256": "10b673f76e0894d45ac1a68d5bc6b3b14fb6c229928db49600606cfd7eb7d8be",
+      "shape": "single-query",
+      "query_shape": [
+        1,
+        12,
+        1,
+        64
+      ],
+      "key_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "score_fp64_min": -66051.9498861134,
+      "score_fp64_max": 1250.6103922370821,
+      "max_score_abs_error": 0.006516605615615845,
+      "max_prob_abs_error": 0.001015030133511452,
+      "max_output_abs_error": 0.00048536516467700963,
+      "checks": {
+        "scores_close": true,
+        "prob_max_error_le_0_01": true,
+        "output_close": true,
+        "finite": true,
+        "masked_exact_zero": true
+      }
+    }
+  ],
+  "unsupported_mask_immediate_rejection": true,
+  "all_masked_rejected": true,
+  "unsupported_mask_deferred_flag": true,
+  "mask_flag_reset": true,
+  "passed": true
+}

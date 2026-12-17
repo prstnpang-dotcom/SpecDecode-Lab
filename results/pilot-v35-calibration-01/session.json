@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-11-29T15:59:11.732436+00:00",
+  "argv": [
+    "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+    "calibrate",
+    "--out",
+    "results/pilot-v35-calibration-01"
+  ],
+  "code_hash": "d1e5a48f402d954f00633e60d5d9ff1522fdfd9d918c7cd4173766d833986908",
+  "status": "started"
+}

@@ -1,0 +1,166 @@
+{
+  "revision_date": "2026-12-06",
+  "scope": "mathematical/statistical writing revision, retained-log CPU audit and PDF QA; exploratory pilot, no new model runs or inferential statistics",
+  "verified_facts": {
+    "fixed_k4_ratio_of_means": 1.011330920765296,
+    "hf_dynamic_ratio_of_means": 0.9899428051298214,
+    "global_selected_ar_rows": 16,
+    "bucket_selected_ar_rows": 16,
+    "calibration_acquisition_seconds": 17.174483499955386,
+    "calibration_inclusive_seconds": 19.808531099930406,
+    "pdf_pages": 12,
+    "numbered_equations": 12,
+    "references": 15,
+    "unchanged_input_hashes_checked": 25,
+    "frozen_engine_code_hash": "2b65c52ed061e9b0fe801cfae13a8a3eb4dbc27767f5ff8b3336ccd68eb42703"
+  },
+  "old_version_archive": "docs\\history\\paper-pre-math-20261206",
+  "unexecuted": [
+    "GPU experiments",
+    "model loading or generation",
+    "new holdout evaluation"
+  ],
+  "not_computed": [
+    "confidence intervals",
+    "p-values or significance tests",
+    "population treatment effects",
+    "per-round acceptance rate",
+    "draft/verification cost decomposition",
+    "full-path floating-point error bounds"
+  ],
+  "artifacts": [
+    {
+      "path": "docs\\manuscript\\specdecode-full-paper-en.md",
+      "sha256": "35d74668167f2ce8ec35bfc79ade17f3d2a568225af4c4fcfafc7a8997e05648",
+      "bytes": 47744
+    },
+    {
+      "path": "docs\\application\\consultant-research-report-zh-20261130.md",
+      "sha256": "15f4e65d28624ae0a1377f1b5249966ce43911ccc91e336b3e3c26ff7f709a63",
+      "bytes": 34510
+    },
+    {
+      "path": "output\\pdf\\specdecode-full-paper-en.pdf",
+      "sha256": "6dbf29d00505b2e23dc8e38904860386186c69a59cd67d50f702ae639d829a90",
+      "bytes": 321191
+    },
+    {
+      "path": "docs\\manuscript\\specdecode-full-paper-en.tex",
+      "sha256": "4d08028571068f5cf081daaafb80af72b85d3f51239586ece19018c47ec1ac87",
+      "bytes": 56284
+    },
+    {
+      "path": "evidence\\verification\\full-paper-pdf-qa\\qa.json",
+      "sha256": "13f191e861b9f25bf1d4f64fca1e8bb26fa5ad70e74d03b79e21151d20a0d4bd",
+      "bytes": 4203
+    },
+    {
+      "path": "docs\\reviews\\acceptance\\full-paper-citation-verification-20261130.md",
+      "sha256": "114a597b8a71599bff4fe4920f1cfd59b671d940f1c271bfd3409d7c05d99378",
+      "bytes": 21398
+    },
+    {
+      "path": "docs\\reviews\\acceptance\\math-citation-review-20261206.md",
+      "sha256": "bd6da5bbea238ca5740e345533c8fa9388bee2f2fe72fa2089f5b19707822fa1",
+      "bytes": 20764
+    },
+    {
+      "path": "results\\paper-math-20261206\\recomputed-metrics.json",
+      "sha256": "a38c76172bfae91a4024b7622b5f3fff01009d28049a09b312ab2fd96034a479",
+      "bytes": 62070
+    },
+    {
+      "path": "results\\paper-math-20261206\\audit.md",
+      "sha256": "9441c7757d5bca46410b5a5586b991ac4ebf1f1cc888930654c33c4a53758502",
+      "bytes": 16382
+    },
+    {
+      "path": "scripts\\recompute_paper_math_20261206.py",
+      "sha256": "3d6e5c61a3a64d477f816666cbb9afc8fe626996f5e1707d4ec02bb17011ea4f",
+      "bytes": 33295
+    },
+    {
+      "path": "docs\\manuscript\\math-revision-log-20261206.md",
+      "sha256": "699fc9c190ed25e8da17a327c19033b8a937ca98cd913c3239ff1eab63cc646f",
+      "bytes": 5446
+    },
+    {
+      "path": "results\\pilot-v36-analysis-01\\summary.json",
+      "sha256": "3b81bda4506bcc54dccd73117c067da1c15b32778988e8403f4fe841630fe971",
+      "bytes": 29473
+    },
+    {
+      "path": "scripts\\build_math_revision_pdf.py",
+      "sha256": "0f6fd067fd5aeeabeb063221dc9f28b5cad4866ec0dba8ec6a4c56bed6735bf8",
+      "bytes": 2824
+    },
+    {
+      "path": "scripts\\inspect_full_paper_pdf.py",
+      "sha256": "fd5eb9282413a8ce9f784b62787d391dc6b575a8c8737e873655e4f0aef1cd1e",
+      "bytes": 2306
+    },
+    {
+      "path": "docs\\manuscript\\full-paper-evidence-map.md",
+      "sha256": "ad46df82760fa6c4ae2be7bdbb58c77a7318d22d165d45f6ed86b4f281471e51",
+      "bytes": 8748
+    },
+    {
+      "path": "docs\\manuscript\\full-paper-blueprint.md",
+      "sha256": "41d8200aab10980e9c8e03905f18138d473df61b8432b220f7aadd31abb645d9",
+      "bytes": 4471
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "b4382257ec30933eec53cac460b2bd9bb20b5017e90bbb057163c1ff4c445ce9",
+      "bytes": 9190
+    },
+    {
+      "path": "README.md",
+      "sha256": "c2e3ab508a2259766639edd407af484c4c001d18e66b9c21cbd8144c4675c41f",
+      "bytes": 5236
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-1-protocol-timeline.pdf",
+      "sha256": "60dfad4183b6ff47f100c59fde25b52080d82ac811fb034a6125d16fddb1b543",
+      "bytes": 56065
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-2-near-tie-diagnostic.pdf",
+      "sha256": "146bb18bf82112e417bfa0f725b258d8594d2c70b9171788de3314aad3add473",
+      "bytes": 35080
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-3-source-latency-ratios.pdf",
+      "sha256": "c49808ed372c0cbc06040d95fdb03089eca942af61eceb173593113c4c057223",
+      "bytes": 37196
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-4-target-calls-vs-speed.pdf",
+      "sha256": "6fdd91c2d16009780f952a869a964e3587b17df67a0fc61ffc224efd310b1c29",
+      "bytes": 40671
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-1-protocol-timeline.png",
+      "sha256": "f37026b3aecec24dd82119d23047856bef0d3427dcca22c6e2338f1a17a6a4d7",
+      "bytes": 65195
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-2-near-tie-diagnostic.png",
+      "sha256": "81baa6bc62491517ddff1f89e7e212ed83a2687156cfed91cac57e3183329548",
+      "bytes": 40467
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-3-source-latency-ratios.png",
+      "sha256": "0c9fcd855714a001b6d162780bbc1258678e50f6f6f6c3470e8ab8bd5da4d1a4",
+      "bytes": 57385
+    },
+    {
+      "path": "results\\full-paper-assets\\figure-4-target-calls-vs-speed.png",
+      "sha256": "5bc07934da2adbe4acf03e0973ea653424fc41b5a7a4a1793feed9241bea79eb",
+      "bytes": 73866
+    }
+  ],
+  "verifier": "scripts\\verify_full_paper.py",
+  "verifier_sha256": "152a7ab1668ee1b8e7306efaa4c100d81448358e236cf8cd7b345d672f35c366",
+  "status": "passed"
+}

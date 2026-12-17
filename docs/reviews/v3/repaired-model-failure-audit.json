@@ -1,0 +1,179 @@
+{
+  "source_sha256": "ea3cdbcb0ac63a723be1e450f7efd7f57ebe9e0f3b806028201f164267959a4d",
+  "code_hash": "e5829c79793851f6138b87abd039626400d481de9908535644b191539f088706",
+  "checks": {
+    "initial_logits_finite": false,
+    "real_16_token_exact_ids": false,
+    "actual_cached_q1": false,
+    "some_acceptance": false,
+    "some_rejection": true,
+    "injected_target_and_draft_rejected": true,
+    "recovery_and_flag_reset": true,
+    "config_reset": true,
+    "flag_cleared": true
+  },
+  "prompts": [
+    {
+      "text": "The capital of France is",
+      "initial": [
+        {
+          "model": "target",
+          "finite": 251520,
+          "total": 251520,
+          "top5_ids": [
+            7785,
+            253,
+            247,
+            275,
+            671
+          ]
+        },
+        {
+          "model": "draft",
+          "finite": 0,
+          "total": 251520,
+          "top5_ids": [
+            1,
+            0,
+            2,
+            4,
+            3
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "method": "AR",
+          "error": null,
+          "output_tokens": 16,
+          "raw_logits_all_finite": true,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          }
+        },
+        {
+          "method": "FIXED_K4",
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "output_tokens": 0,
+          "raw_logits_all_finite": false,
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          }
+        },
+        {
+          "method": "HF_DYNAMIC",
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "output_tokens": 0,
+          "raw_logits_all_finite": false,
+          "forward_counts": {
+            "target": 16,
+            "draft": 120
+          }
+        },
+        {
+          "method": "GLOBAL",
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "output_tokens": 0,
+          "raw_logits_all_finite": false,
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          }
+        },
+        {
+          "method": "BUCKET",
+          "error": null,
+          "output_tokens": 16,
+          "raw_logits_all_finite": true,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          }
+        }
+      ]
+    },
+    {
+      "text": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "initial": [
+        {
+          "model": "target",
+          "finite": 1056384,
+          "total": 1056384,
+          "top5_ids": [
+            5713,
+            295,
+            313,
+            337,
+            470
+          ]
+        },
+        {
+          "model": "draft",
+          "finite": 0,
+          "total": 1056384,
+          "top5_ids": [
+            1,
+            0,
+            2,
+            4,
+            3
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "method": "AR",
+          "error": null,
+          "output_tokens": 16,
+          "raw_logits_all_finite": true,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          }
+        },
+        {
+          "method": "FIXED_K4",
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "output_tokens": 0,
+          "raw_logits_all_finite": false,
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          }
+        },
+        {
+          "method": "HF_DYNAMIC",
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "output_tokens": 0,
+          "raw_logits_all_finite": false,
+          "forward_counts": {
+            "target": 16,
+            "draft": 120
+          }
+        },
+        {
+          "method": "GLOBAL",
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "output_tokens": 0,
+          "raw_logits_all_finite": false,
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          }
+        },
+        {
+          "method": "BUCKET",
+          "error": null,
+          "output_tokens": 16,
+          "raw_logits_all_finite": true,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          }
+        }
+      ]
+    }
+  ]
+}

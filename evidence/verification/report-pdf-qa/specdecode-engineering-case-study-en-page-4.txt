@@ -1,0 +1,42 @@
+SpecDecode-Lab v3.6 | Exploratory pilot | Correctness restored; no speed-up established 4
+6. What the evidence supports
+Supported: in this setting the AR/speculative disagreement was a precision effect at a near-tie, and a uniform
+FP32 protocol produced exact agreement on all 96 pilot requests. Not supported: a speed-up. Fixed k4 is
+roughly at parity on average, with large source-to-source spread that tracks how many draft tokens were
+accepted; HF dynamic is slightly slower by the ratio of means and faster by the mean of ratios, so no direction
+is claimed. The calibrated selectors never chose speculation, so no length-bucket benefit or finite payback
+count exists. FP32 doubles weight and KV traffic relative to FP16 and changes the speed trade-off, so these
+timings do not transfer to FP16/BF16 deployments, other GPUs, batching or other model pairs.
+Contribution: a reproducible local pipeline with exact-ID gating, a documented numerical root-cause analysis
+with single-factor interventions, and a protocol revision that restored correctness without relaxing acceptance.
+Speculative decoding, dynamic speculation, fallback to AR and higher-precision attention are upstream ideas,
+not inventions here.
+Ownership, limits and reproduction
+7. Review and ownership
+An AI agent implemented and executed v3.6; a separate AI reviewer, using CPU only, recomputed hashes,
+freeze order, all 96 raw rows and the latency ratios, and returned a conditional pass with only minor wording
+issues, which are corrected here. The user set the research aims, constraints and review rules. Code,
+synthetic inputs, execution and writing were AI-assisted; the user has not yet completed the hand calculation,
+parameter modification or raw-log recomputation, so personal mastery is unassessed.
+Process record: the first diagnostic attempt failed on a cache-crop API misuse and its evidence folder was
+deleted (log and budget entry retained); one smoke attempt was aborted by the PowerShell wrapper and its
+GPU time was added as an estimated 20 s upper bound. Cumulative GPU time is about 455 s of a 2700 s
+budget. No paid cloud, publication or external contact.
+8. Limitations and next steps
+Eight synthetic sources with two repeats each; no confidence intervals; no formal holdout; no
+development-selected best fixed k; one GPU, batch 1, one model pair; O-S-P1 exposed. Next steps (not
+done): measure per-step FP32 margins to quantify how often near-ties occur; compare a best fixed k selected
+on calibration data; test new disclosed data; and evaluate whether exact-gated speculative decoding can be
+faster in FP16 with batch-invariant computation.
+9. Evidence map
+Protocol: docs/plans/2026-11-30-protocol-v3.6-fp32.md. Diagnostics:
+evidence/verification/v36-shape-cache-20261129T163022304419Z,
+v36-fp32-feasibility-20261129T163132096599Z. Regression: v36-regression-red-01,
+v36-regression-green-01. Smoke: smoke-v36-02. Freeze: evidence/freezes/pilot-20261129T163442483778Z.
+Runs: results/pilot-v36-calibration-01, pilot-v36-observation-01, pilot-v36-analysis-01. Review:
+docs/reviews/v3/gate-v36-review.md. v3.5 materials: results/pilot-v35-*, docs/history/manuscript-v35.
+Sources: Leviathan et al., Fast Inference from Transformers via Speculative Decoding, ICML 2023
+(https://proceedings.mlr.press/v202/leviathan23a.html). PyTorch 2.8 numerical accuracy notes
+(https://docs.pytorch.org/docs/2.8/notes/numerical_accuracy.html): batched or sliced floating-point
+computations need not be bitwise identical. Hugging Face Transformers assisted generation at the pinned
+version.

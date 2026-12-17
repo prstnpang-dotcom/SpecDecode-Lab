@@ -1,0 +1,46 @@
+{
+  "models": [
+    [
+      "EleutherAI/pythia-1.4b",
+      "fedc38a16eea3bd36a96b906d78d11d2ce18ed79"
+    ],
+    [
+      "EleutherAI/pythia-160m",
+      "50f5173d932e8e61f858120bcb800b97af589f46"
+    ]
+  ],
+  "torch": "2.8.0+cu126",
+  "transformers": "5.24.1",
+  "dtype": "float16",
+  "attention": "eager",
+  "batch": 1,
+  "do_sample": false,
+  "max_new_tokens": 32,
+  "eos": 0,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "capability": [
+    8,
+    9
+  ],
+  "driver": "572.16",
+  "code_hash": "51248ec250b1bdadbb927df2009441899eeb388f6f2162f9ac44852e122783aa",
+  "tokenizer_vocab_hash": "23b67c08a5f80b6336a6ec4c199516003fa1a3012d2c4463499b3eb74cdea014",
+  "cuda_matmul_allow_tf32": false,
+  "deterministic_algorithms": false,
+  "loading_device_map": {
+    "": "cuda:0"
+  },
+  "accelerate": "1.16.0",
+  "parameter_placement": [
+    {
+      "cuda:0/torch.float16": 1414647808
+    },
+    {
+      "cuda:0/torch.float16": 162322944
+    }
+  ],
+  "weight_sha256": [
+    "ad4388632e922d0c58c23cb315292d516deb70af0573f9c1543ce84158bff59c",
+    "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+  ]
+}

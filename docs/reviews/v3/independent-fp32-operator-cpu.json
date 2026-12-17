@@ -1,0 +1,53 @@
+{
+  "scope": "C independent CPU FP64 same-QKV and mask tests; not CUDA or full-model equivalence",
+  "source_sha256": "45c8638f1a9aaf450f346fdb7f5a4ae16f026ab1aa8584966c9a18af12810103",
+  "cases": [
+    {
+      "file": "first-failure-1-layer-10.pt",
+      "mode": "prefill",
+      "checks": {
+        "score_close": true,
+        "probability_error": 0.00023514505328769975,
+        "output_close": true,
+        "masked_probability_zero": true,
+        "all_finite": true
+      }
+    },
+    {
+      "file": "first-failure-1-layer-10.pt",
+      "mode": "last-query-slice",
+      "checks": {
+        "score_close": true,
+        "probability_error": 0.0008626597695262084,
+        "output_close": true,
+        "masked_probability_zero": true,
+        "all_finite": true
+      }
+    },
+    {
+      "file": "first-failure-3-layer-10.pt",
+      "mode": "prefill",
+      "checks": {
+        "score_close": true,
+        "probability_error": 0.0058801263359234135,
+        "output_close": true,
+        "masked_probability_zero": true,
+        "all_finite": true
+      }
+    },
+    {
+      "file": "first-failure-3-layer-10.pt",
+      "mode": "last-query-slice",
+      "checks": {
+        "score_close": true,
+        "probability_error": 0.001461852808368247,
+        "output_close": true,
+        "masked_probability_zero": true,
+        "all_finite": true
+      }
+    }
+  ],
+  "boolean_true_visible": true,
+  "unsupported_bias_rejected": true,
+  "passed": true
+}

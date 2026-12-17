@@ -1,0 +1,30 @@
+[
+  {
+    "path": "src/specdecode_lab/policy.py",
+    "sha256": "f3d57b04e00cbf8c597ecb4d52d29023062b0641144a5989fb56dda0a4a76e4a"
+  },
+  {
+    "path": "src/specdecode_lab/runner.py",
+    "sha256": "eea7d001695e901d1d8c65d8fa2f8cf61a31d9c8f03719307f211b578b6d8010"
+  },
+  {
+    "path": "src/specdecode_lab/__init__.py",
+    "sha256": "5e8a22a222a5449e104408d3b1fdb32804d0760a75140b1aec05bf47472231e0"
+  },
+  {
+    "path": "src/specdecode_lab/__main__.py",
+    "sha256": "c850900bbda1eeb91f2d82df07631748bf446fef7fd196a4ed0c52f103171f84"
+  },
+  {
+    "path": "tests/test_core_stdlib.py",
+    "sha256": "b916661f8f872af41f01474b460611290ef2a6879bd7a0bf02aa9eaeeef0bc80"
+  },
+  {
+    "path": "evidence/runtime/cpu-tests.log",
+    "sha256": "aedff5ca950240c82997ef82c0b0e553fd6476d01b115ee032d5d8716c897816"
+  },
+  {
+    "path": "docs/reviews/v3/independent-cpu-tests.log",
+    "sha256": "aedff5ca950240c82997ef82c0b0e553fd6476d01b115ee032d5d8716c897816"
+  }
+]

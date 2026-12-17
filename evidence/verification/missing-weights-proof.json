@@ -1,0 +1,6 @@
+{
+  "expected_exit": 1,
+  "scope": "Expected failure before frozen weights complete; not model correctness test",
+  "actual_exit": 1,
+  "command": "scripts/run.ps1 smoke --out evidence/verification/missing-weights-01"
+}

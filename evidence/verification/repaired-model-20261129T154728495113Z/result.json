@@ -1,0 +1,4498 @@
+{
+  "scope": "non-pilot correctness only, controlled min_new_tokens16; no performance use of diagnostic durations",
+  "prompts": [
+    {
+      "text": "The capital of France is",
+      "initial_logits": [
+        {
+          "model": "target",
+          "finite": 251520,
+          "total": 251520,
+          "top5_ids": [
+            7785,
+            253,
+            247,
+            275,
+            671
+          ]
+        },
+        {
+          "model": "draft",
+          "finite": 0,
+          "total": 251520,
+          "top5_ids": [
+            1,
+            0,
+            2,
+            4,
+            3
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "source_id": "nonpilot-0",
+          "repeat": 0,
+          "method": "AR",
+          "input_tokens": 5,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2929 MiB, 572.16, 56, 12.76 W, 1890 MHz",
+          "raw_logits_all_finite": true,
+          "seconds": 0.5295292000519112,
+          "selected": "AR",
+          "uncertain": false,
+          "output_tokens": 16,
+          "output_ids": [
+            7785,
+            15,
+            187,
+            187,
+            510,
+            5347,
+            273,
+            253,
+            1986,
+            2077,
+            310,
+            5041,
+            13,
+            399,
+            15,
+            36
+          ],
+          "peak_allocated": 3169251840,
+          "peak_reserved": 3183476736,
+          "assistant_config_after": {
+            "max_length": null,
+            "max_new_tokens": null,
+            "min_length": null,
+            "min_new_tokens": null,
+            "early_stopping": null,
+            "max_time": null,
+            "stop_strings": null,
+            "do_sample": null,
+            "num_beams": null,
+            "use_mtp": null,
+            "use_cache": true,
+            "cache_implementation": null,
+            "cache_config": null,
+            "max_cache_len": null,
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "min_p": null,
+            "top_h": null,
+            "typical_p": null,
+            "epsilon_cutoff": null,
+            "eta_cutoff": null,
+            "repetition_penalty": null,
+            "encoder_repetition_penalty": null,
+            "length_penalty": null,
+            "no_repeat_ngram_size": null,
+            "bad_words_ids": null,
+            "renormalize_logits": null,
+            "forced_bos_token_id": null,
+            "forced_eos_token_id": null,
+            "remove_invalid_values": null,
+            "exponential_decay_length_penalty": null,
+            "suppress_tokens": null,
+            "begin_suppress_tokens": null,
+            "sequence_bias": null,
+            "token_healing": null,
+            "guidance_scale": null,
+            "watermarking_config": null,
+            "num_return_sequences": null,
+            "output_attentions": null,
+            "output_hidden_states": null,
+            "output_scores": null,
+            "output_logits": null,
+            "return_dict_in_generate": null,
+            "pad_token_id": null,
+            "bos_token_id": 0,
+            "eos_token_id": 0,
+            "encoder_no_repeat_ngram_size": null,
+            "decoder_start_token_id": null,
+            "is_assistant": null,
+            "num_assistant_tokens": null,
+            "num_assistant_tokens_schedule": null,
+            "assistant_confidence_threshold": null,
+            "prompt_lookup_num_tokens": null,
+            "max_matching_ngram_size": null,
+            "assistant_early_exit": null,
+            "assistant_lookbehind": null,
+            "target_lookbehind": null,
+            "assistant_ensemble_weight": null,
+            "speculation_type": null,
+            "compile_config": null,
+            "disable_compile": null,
+            "continuous_batching_config": null,
+            "low_memory": null,
+            "penalty_alpha": null,
+            "dola_layers": null,
+            "diversity_penalty": null,
+            "num_beam_groups": null,
+            "constraints": null,
+            "force_words_ids": null,
+            "prefill_chunk_size": null,
+            "_from_model_config": true,
+            "transformers_version": "5.24.1"
+          },
+          "error": null,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2925 MiB, 572.16, 58, 20.49 W, 1890 MHz",
+          "cache_trace": [
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": []
+        },
+        {
+          "source_id": "nonpilot-0",
+          "repeat": 0,
+          "method": "FIXED_K4",
+          "input_tokens": 5,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2925 MiB, 572.16, 58, 20.49 W, 2460 MHz",
+          "raw_logits_all_finite": false,
+          "seconds": 1.1215903999982402,
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "failure_phase": "selector_and_generation",
+          "output_tokens": 0,
+          "output_ids": [],
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2921 MiB, 572.16, 59, 31.95 W, 2460 MHz",
+          "cache_trace": [
+            {
+              "model": "draft",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 9,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 4,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 3,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": [
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 3,
+              "accepted": 0
+            },
+            {
+              "proposed": 2,
+              "accepted": 0
+            },
+            {
+              "proposed": 1,
+              "accepted": 0
+            },
+            {
+              "proposed": 0,
+              "accepted": 0
+            }
+          ]
+        },
+        {
+          "source_id": "nonpilot-0",
+          "repeat": 0,
+          "method": "HF_DYNAMIC",
+          "input_tokens": 5,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2921 MiB, 572.16, 59, 31.38 W, 2460 MHz",
+          "raw_logits_all_finite": false,
+          "seconds": 1.8871269000228494,
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "failure_phase": "selector_and_generation",
+          "output_tokens": 0,
+          "output_ids": [],
+          "forward_counts": {
+            "target": 16,
+            "draft": 120
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 60, 30.45 W, 2055 MHz",
+          "cache_trace": [
+            {
+              "model": "draft",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 20,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 15,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 14,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 13,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 12,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 11,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 10,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 9,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 8,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 7,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 6,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 4,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 3,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": [
+            {
+              "proposed": 15,
+              "accepted": 0
+            },
+            {
+              "proposed": 14,
+              "accepted": 0
+            },
+            {
+              "proposed": 13,
+              "accepted": 0
+            },
+            {
+              "proposed": 12,
+              "accepted": 0
+            },
+            {
+              "proposed": 11,
+              "accepted": 0
+            },
+            {
+              "proposed": 10,
+              "accepted": 0
+            },
+            {
+              "proposed": 9,
+              "accepted": 0
+            },
+            {
+              "proposed": 8,
+              "accepted": 0
+            },
+            {
+              "proposed": 7,
+              "accepted": 0
+            },
+            {
+              "proposed": 6,
+              "accepted": 0
+            },
+            {
+              "proposed": 5,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 3,
+              "accepted": 0
+            },
+            {
+              "proposed": 2,
+              "accepted": 0
+            },
+            {
+              "proposed": 1,
+              "accepted": 0
+            },
+            {
+              "proposed": 0,
+              "accepted": 0
+            }
+          ]
+        },
+        {
+          "source_id": "nonpilot-0",
+          "repeat": 0,
+          "method": "GLOBAL",
+          "input_tokens": 5,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 60, 29.84 W, 2055 MHz",
+          "raw_logits_all_finite": false,
+          "seconds": 1.0802317999769002,
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "failure_phase": "selector_and_generation",
+          "output_tokens": 0,
+          "output_ids": [],
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 58, 24.80 W, 1875 MHz",
+          "cache_trace": [
+            {
+              "model": "draft",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 9,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 4,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 3,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": [
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 3,
+              "accepted": 0
+            },
+            {
+              "proposed": 2,
+              "accepted": 0
+            },
+            {
+              "proposed": 1,
+              "accepted": 0
+            },
+            {
+              "proposed": 0,
+              "accepted": 0
+            }
+          ]
+        },
+        {
+          "source_id": "nonpilot-0",
+          "repeat": 0,
+          "method": "BUCKET",
+          "input_tokens": 5,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 58, 24.69 W, 1875 MHz",
+          "raw_logits_all_finite": true,
+          "seconds": 0.3343450999818742,
+          "selected": "AR",
+          "uncertain": true,
+          "output_tokens": 16,
+          "output_ids": [
+            7785,
+            15,
+            187,
+            187,
+            510,
+            5347,
+            273,
+            253,
+            1986,
+            2077,
+            310,
+            5041,
+            13,
+            399,
+            15,
+            36
+          ],
+          "peak_allocated": 3169251840,
+          "peak_reserved": 3208642560,
+          "assistant_config_after": {
+            "max_length": null,
+            "max_new_tokens": null,
+            "min_length": null,
+            "min_new_tokens": null,
+            "early_stopping": null,
+            "max_time": null,
+            "stop_strings": null,
+            "do_sample": null,
+            "num_beams": null,
+            "use_mtp": null,
+            "use_cache": true,
+            "cache_implementation": null,
+            "cache_config": null,
+            "max_cache_len": null,
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "min_p": null,
+            "top_h": null,
+            "typical_p": null,
+            "epsilon_cutoff": null,
+            "eta_cutoff": null,
+            "repetition_penalty": null,
+            "encoder_repetition_penalty": null,
+            "length_penalty": null,
+            "no_repeat_ngram_size": null,
+            "bad_words_ids": null,
+            "renormalize_logits": null,
+            "forced_bos_token_id": null,
+            "forced_eos_token_id": null,
+            "remove_invalid_values": null,
+            "exponential_decay_length_penalty": null,
+            "suppress_tokens": null,
+            "begin_suppress_tokens": null,
+            "sequence_bias": null,
+            "token_healing": null,
+            "guidance_scale": null,
+            "watermarking_config": null,
+            "num_return_sequences": null,
+            "output_attentions": null,
+            "output_hidden_states": null,
+            "output_scores": null,
+            "output_logits": null,
+            "return_dict_in_generate": null,
+            "pad_token_id": null,
+            "bos_token_id": 0,
+            "eos_token_id": 0,
+            "encoder_no_repeat_ngram_size": null,
+            "decoder_start_token_id": null,
+            "is_assistant": null,
+            "num_assistant_tokens": null,
+            "num_assistant_tokens_schedule": null,
+            "assistant_confidence_threshold": null,
+            "prompt_lookup_num_tokens": null,
+            "max_matching_ngram_size": null,
+            "assistant_early_exit": null,
+            "assistant_lookbehind": null,
+            "target_lookbehind": null,
+            "assistant_ensemble_weight": null,
+            "speculation_type": null,
+            "compile_config": null,
+            "disable_compile": null,
+            "continuous_batching_config": null,
+            "low_memory": null,
+            "penalty_alpha": null,
+            "dola_layers": null,
+            "diversity_penalty": null,
+            "num_beam_groups": null,
+            "constraints": null,
+            "force_words_ids": null,
+            "prefill_chunk_size": null,
+            "_from_model_config": true,
+            "transformers_version": "5.24.1"
+          },
+          "error": null,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 59, 27.99 W, 1980 MHz",
+          "cache_trace": [
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": []
+        }
+      ],
+      "exact_ids_equal": false
+    },
+    {
+      "text": "def fibonacci(n):\n    if n <= 1:\n        return n\n    return",
+      "initial_logits": [
+        {
+          "model": "target",
+          "finite": 1056384,
+          "total": 1056384,
+          "top5_ids": [
+            5713,
+            295,
+            313,
+            337,
+            470
+          ]
+        },
+        {
+          "model": "draft",
+          "finite": 0,
+          "total": 1056384,
+          "top5_ids": [
+            1,
+            0,
+            2,
+            4,
+            3
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "source_id": "nonpilot-1",
+          "repeat": 0,
+          "method": "AR",
+          "input_tokens": 21,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 59, 28.37 W, 1980 MHz",
+          "raw_logits_all_finite": true,
+          "seconds": 0.3492829999886453,
+          "selected": "AR",
+          "uncertain": false,
+          "output_tokens": 16,
+          "output_ids": [
+            5713,
+            251,
+            42401,
+            9,
+            79,
+            14,
+            18,
+            10,
+            559,
+            5713,
+            251,
+            42401,
+            9,
+            79,
+            14,
+            19
+          ],
+          "peak_allocated": 3174007296,
+          "peak_reserved": 3208642560,
+          "assistant_config_after": {
+            "max_length": null,
+            "max_new_tokens": null,
+            "min_length": null,
+            "min_new_tokens": null,
+            "early_stopping": null,
+            "max_time": null,
+            "stop_strings": null,
+            "do_sample": null,
+            "num_beams": null,
+            "use_mtp": null,
+            "use_cache": true,
+            "cache_implementation": null,
+            "cache_config": null,
+            "max_cache_len": null,
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "min_p": null,
+            "top_h": null,
+            "typical_p": null,
+            "epsilon_cutoff": null,
+            "eta_cutoff": null,
+            "repetition_penalty": null,
+            "encoder_repetition_penalty": null,
+            "length_penalty": null,
+            "no_repeat_ngram_size": null,
+            "bad_words_ids": null,
+            "renormalize_logits": null,
+            "forced_bos_token_id": null,
+            "forced_eos_token_id": null,
+            "remove_invalid_values": null,
+            "exponential_decay_length_penalty": null,
+            "suppress_tokens": null,
+            "begin_suppress_tokens": null,
+            "sequence_bias": null,
+            "token_healing": null,
+            "guidance_scale": null,
+            "watermarking_config": null,
+            "num_return_sequences": null,
+            "output_attentions": null,
+            "output_hidden_states": null,
+            "output_scores": null,
+            "output_logits": null,
+            "return_dict_in_generate": null,
+            "pad_token_id": null,
+            "bos_token_id": 0,
+            "eos_token_id": 0,
+            "encoder_no_repeat_ngram_size": null,
+            "decoder_start_token_id": null,
+            "is_assistant": null,
+            "num_assistant_tokens": null,
+            "num_assistant_tokens_schedule": null,
+            "assistant_confidence_threshold": null,
+            "prompt_lookup_num_tokens": null,
+            "max_matching_ngram_size": null,
+            "assistant_early_exit": null,
+            "assistant_lookbehind": null,
+            "target_lookbehind": null,
+            "assistant_ensemble_weight": null,
+            "speculation_type": null,
+            "compile_config": null,
+            "disable_compile": null,
+            "continuous_batching_config": null,
+            "low_memory": null,
+            "penalty_alpha": null,
+            "dola_layers": null,
+            "diversity_penalty": null,
+            "num_beam_groups": null,
+            "constraints": null,
+            "force_words_ids": null,
+            "prefill_chunk_size": null,
+            "_from_model_config": true,
+            "transformers_version": "5.24.1"
+          },
+          "error": null,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 59, 33.54 W, 2250 MHz",
+          "cache_trace": [
+            {
+              "model": "target",
+              "q_len": 21,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": []
+        },
+        {
+          "source_id": "nonpilot-1",
+          "repeat": 0,
+          "method": "FIXED_K4",
+          "input_tokens": 21,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2901 MiB, 572.16, 59, 33.54 W, 2250 MHz",
+          "raw_logits_all_finite": false,
+          "seconds": 1.038607000024058,
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "failure_phase": "selector_and_generation",
+          "output_tokens": 0,
+          "output_ids": [],
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 60, 31.82 W, 2190 MHz",
+          "cache_trace": [
+            {
+              "model": "draft",
+              "q_len": 21,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 25,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 4,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 3,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": [
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 3,
+              "accepted": 0
+            },
+            {
+              "proposed": 2,
+              "accepted": 0
+            },
+            {
+              "proposed": 1,
+              "accepted": 0
+            },
+            {
+              "proposed": 0,
+              "accepted": 0
+            }
+          ]
+        },
+        {
+          "source_id": "nonpilot-1",
+          "repeat": 0,
+          "method": "HF_DYNAMIC",
+          "input_tokens": 21,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 60, 31.80 W, 2430 MHz",
+          "raw_logits_all_finite": false,
+          "seconds": 1.8261116999201477,
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "failure_phase": "selector_and_generation",
+          "output_tokens": 0,
+          "output_ids": [],
+          "forward_counts": {
+            "target": 16,
+            "draft": 120
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 58, 23.08 W, 1740 MHz",
+          "cache_trace": [
+            {
+              "model": "draft",
+              "q_len": 21,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 36,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 15,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 14,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 13,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 12,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 11,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 10,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 9,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 8,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 7,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 6,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 4,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 3,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": [
+            {
+              "proposed": 15,
+              "accepted": 0
+            },
+            {
+              "proposed": 14,
+              "accepted": 0
+            },
+            {
+              "proposed": 13,
+              "accepted": 0
+            },
+            {
+              "proposed": 12,
+              "accepted": 0
+            },
+            {
+              "proposed": 11,
+              "accepted": 0
+            },
+            {
+              "proposed": 10,
+              "accepted": 0
+            },
+            {
+              "proposed": 9,
+              "accepted": 0
+            },
+            {
+              "proposed": 8,
+              "accepted": 0
+            },
+            {
+              "proposed": 7,
+              "accepted": 0
+            },
+            {
+              "proposed": 6,
+              "accepted": 0
+            },
+            {
+              "proposed": 5,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 3,
+              "accepted": 0
+            },
+            {
+              "proposed": 2,
+              "accepted": 0
+            },
+            {
+              "proposed": 1,
+              "accepted": 0
+            },
+            {
+              "proposed": 0,
+              "accepted": 0
+            }
+          ]
+        },
+        {
+          "source_id": "nonpilot-1",
+          "repeat": 0,
+          "method": "GLOBAL",
+          "input_tokens": 21,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 58, 23.08 W, 1740 MHz",
+          "raw_logits_all_finite": false,
+          "seconds": 1.1056876999791712,
+          "error": "FloatingPointError('non-finite raw model logits detected')",
+          "failure_phase": "selector_and_generation",
+          "output_tokens": 0,
+          "output_ids": [],
+          "forward_counts": {
+            "target": 16,
+            "draft": 54
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 58, 22.74 W, 1650 MHz",
+          "cache_trace": [
+            {
+              "model": "draft",
+              "q_len": 21,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 25,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 5,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 4,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 3,
+              "past_length": 0
+            },
+            {
+              "model": "draft",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 2,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": [
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 4,
+              "accepted": 0
+            },
+            {
+              "proposed": 3,
+              "accepted": 0
+            },
+            {
+              "proposed": 2,
+              "accepted": 0
+            },
+            {
+              "proposed": 1,
+              "accepted": 0
+            },
+            {
+              "proposed": 0,
+              "accepted": 0
+            }
+          ]
+        },
+        {
+          "source_id": "nonpilot-1",
+          "repeat": 0,
+          "method": "BUCKET",
+          "input_tokens": 21,
+          "max_new_tokens": 16,
+          "min_new_tokens": 16,
+          "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 58, 21.99 W, 1650 MHz",
+          "raw_logits_all_finite": true,
+          "seconds": 0.334376799990423,
+          "selected": "AR",
+          "uncertain": true,
+          "output_tokens": 16,
+          "output_ids": [
+            5713,
+            251,
+            42401,
+            9,
+            79,
+            14,
+            18,
+            10,
+            559,
+            5713,
+            251,
+            42401,
+            9,
+            79,
+            14,
+            19
+          ],
+          "peak_allocated": 3174007296,
+          "peak_reserved": 3212836864,
+          "assistant_config_after": {
+            "max_length": null,
+            "max_new_tokens": null,
+            "min_length": null,
+            "min_new_tokens": null,
+            "early_stopping": null,
+            "max_time": null,
+            "stop_strings": null,
+            "do_sample": null,
+            "num_beams": null,
+            "use_mtp": null,
+            "use_cache": true,
+            "cache_implementation": null,
+            "cache_config": null,
+            "max_cache_len": null,
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "min_p": null,
+            "top_h": null,
+            "typical_p": null,
+            "epsilon_cutoff": null,
+            "eta_cutoff": null,
+            "repetition_penalty": null,
+            "encoder_repetition_penalty": null,
+            "length_penalty": null,
+            "no_repeat_ngram_size": null,
+            "bad_words_ids": null,
+            "renormalize_logits": null,
+            "forced_bos_token_id": null,
+            "forced_eos_token_id": null,
+            "remove_invalid_values": null,
+            "exponential_decay_length_penalty": null,
+            "suppress_tokens": null,
+            "begin_suppress_tokens": null,
+            "sequence_bias": null,
+            "token_healing": null,
+            "guidance_scale": null,
+            "watermarking_config": null,
+            "num_return_sequences": null,
+            "output_attentions": null,
+            "output_hidden_states": null,
+            "output_scores": null,
+            "output_logits": null,
+            "return_dict_in_generate": null,
+            "pad_token_id": null,
+            "bos_token_id": 0,
+            "eos_token_id": 0,
+            "encoder_no_repeat_ngram_size": null,
+            "decoder_start_token_id": null,
+            "is_assistant": null,
+            "num_assistant_tokens": null,
+            "num_assistant_tokens_schedule": null,
+            "assistant_confidence_threshold": null,
+            "prompt_lookup_num_tokens": null,
+            "max_matching_ngram_size": null,
+            "assistant_early_exit": null,
+            "assistant_lookbehind": null,
+            "target_lookbehind": null,
+            "assistant_ensemble_weight": null,
+            "speculation_type": null,
+            "compile_config": null,
+            "disable_compile": null,
+            "continuous_batching_config": null,
+            "low_memory": null,
+            "penalty_alpha": null,
+            "dola_layers": null,
+            "diversity_penalty": null,
+            "num_beam_groups": null,
+            "constraints": null,
+            "force_words_ids": null,
+            "prefill_chunk_size": null,
+            "_from_model_config": true,
+            "transformers_version": "5.24.1"
+          },
+          "error": null,
+          "forward_counts": {
+            "target": 16,
+            "draft": 0
+          },
+          "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 58, 25.94 W, 1845 MHz",
+          "cache_trace": [
+            {
+              "model": "target",
+              "q_len": 21,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            },
+            {
+              "model": "target",
+              "q_len": 1,
+              "past_length": 0
+            }
+          ],
+          "acceptance": []
+        }
+      ],
+      "exact_ids_equal": false
+    }
+  ],
+  "config": {
+    "models": [
+      [
+        "EleutherAI/pythia-1.4b",
+        "fedc38a16eea3bd36a96b906d78d11d2ce18ed79"
+      ],
+      [
+        "EleutherAI/pythia-160m",
+        "50f5173d932e8e61f858120bcb800b97af589f46"
+      ]
+    ],
+    "torch": "2.8.0+cu126",
+    "transformers": "5.24.1",
+    "dtype": "float16",
+    "attention": "repaired_eager_fused_scale",
+    "batch": 1,
+    "do_sample": false,
+    "max_new_tokens": 32,
+    "eos": 0,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "capability": [
+      8,
+      9
+    ],
+    "driver": "572.16",
+    "code_hash": "e5829c79793851f6138b87abd039626400d481de9908535644b191539f088706",
+    "tokenizer_vocab_hash": "23b67c08a5f80b6336a6ec4c199516003fa1a3012d2c4463499b3eb74cdea014",
+    "cuda_matmul_allow_tf32": false,
+    "deterministic_algorithms": false,
+    "loading_device_map": {
+      "": "cuda:0"
+    },
+    "accelerate": "1.16.0",
+    "parameter_placement": [
+      {
+        "cuda:0/torch.float16": 1414647808
+      },
+      {
+        "cuda:0/torch.float16": 162322944
+      }
+    ],
+    "weight_sha256": [
+      "ad4388632e922d0c58c23cb315292d516deb70af0573f9c1543ce84158bff59c",
+      "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+    ],
+    "attention_backend": {
+      "id": "gpt_neox_eager_fused_scale_baddbmm_v1",
+      "sha256": "36f89d7dd8abe4f4272105dabc3d6e7c3014ac471df5e880060404fe28dbc765"
+    },
+    "numerical_guard": {
+      "id": "raw_logits_finite_gpu_flag_v1",
+      "sha256": "cfb1e28b8292c238c41b6c022739604d9ce3729e6542cc50592e21eab39918c7"
+    },
+    "min_new_tokens": 0
+  },
+  "injections": [
+    {
+      "injected_model": 0,
+      "bad": {
+        "source_id": "guard-injection-nonpilot",
+        "repeat": 0,
+        "method": "AR",
+        "input_tokens": 5,
+        "max_new_tokens": 4,
+        "min_new_tokens": 0,
+        "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 58, 25.94 W, 1845 MHz",
+        "raw_logits_all_finite": false,
+        "seconds": 0.019414199981838465,
+        "error": "FloatingPointError('non-finite raw model logits detected')",
+        "failure_phase": "selector_and_generation",
+        "output_tokens": 0,
+        "output_ids": [],
+        "forward_counts": {
+          "target": 1,
+          "draft": 0
+        },
+        "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 58, 26.24 W, 1845 MHz"
+      },
+      "recovery": {
+        "source_id": "guard-injection-nonpilot",
+        "repeat": 0,
+        "method": "AR",
+        "input_tokens": 5,
+        "max_new_tokens": 16,
+        "min_new_tokens": 16,
+        "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 59, 26.24 W, 1845 MHz",
+        "raw_logits_all_finite": true,
+        "seconds": 0.32213580003008246,
+        "selected": "AR",
+        "uncertain": false,
+        "output_tokens": 16,
+        "output_ids": [
+          7785,
+          15,
+          187,
+          187,
+          510,
+          5347,
+          273,
+          253,
+          1986,
+          2077,
+          310,
+          5041,
+          13,
+          399,
+          15,
+          36
+        ],
+        "peak_allocated": 3170861568,
+        "peak_reserved": 3212836864,
+        "assistant_config_after": {
+          "max_length": null,
+          "max_new_tokens": null,
+          "min_length": null,
+          "min_new_tokens": null,
+          "early_stopping": null,
+          "max_time": null,
+          "stop_strings": null,
+          "do_sample": null,
+          "num_beams": null,
+          "use_mtp": null,
+          "use_cache": true,
+          "cache_implementation": null,
+          "cache_config": null,
+          "max_cache_len": null,
+          "temperature": null,
+          "top_k": null,
+          "top_p": null,
+          "min_p": null,
+          "top_h": null,
+          "typical_p": null,
+          "epsilon_cutoff": null,
+          "eta_cutoff": null,
+          "repetition_penalty": null,
+          "encoder_repetition_penalty": null,
+          "length_penalty": null,
+          "no_repeat_ngram_size": null,
+          "bad_words_ids": null,
+          "renormalize_logits": null,
+          "forced_bos_token_id": null,
+          "forced_eos_token_id": null,
+          "remove_invalid_values": null,
+          "exponential_decay_length_penalty": null,
+          "suppress_tokens": null,
+          "begin_suppress_tokens": null,
+          "sequence_bias": null,
+          "token_healing": null,
+          "guidance_scale": null,
+          "watermarking_config": null,
+          "num_return_sequences": null,
+          "output_attentions": null,
+          "output_hidden_states": null,
+          "output_scores": null,
+          "output_logits": null,
+          "return_dict_in_generate": null,
+          "pad_token_id": null,
+          "bos_token_id": 0,
+          "eos_token_id": 0,
+          "encoder_no_repeat_ngram_size": null,
+          "decoder_start_token_id": null,
+          "is_assistant": null,
+          "num_assistant_tokens": null,
+          "num_assistant_tokens_schedule": null,
+          "assistant_confidence_threshold": null,
+          "prompt_lookup_num_tokens": null,
+          "max_matching_ngram_size": null,
+          "assistant_early_exit": null,
+          "assistant_lookbehind": null,
+          "target_lookbehind": null,
+          "assistant_ensemble_weight": null,
+          "speculation_type": null,
+          "compile_config": null,
+          "disable_compile": null,
+          "continuous_batching_config": null,
+          "low_memory": null,
+          "penalty_alpha": null,
+          "dola_layers": null,
+          "diversity_penalty": null,
+          "num_beam_groups": null,
+          "constraints": null,
+          "force_words_ids": null,
+          "prefill_chunk_size": null,
+          "_from_model_config": true,
+          "transformers_version": "5.24.1"
+        },
+        "error": null,
+        "forward_counts": {
+          "target": 16,
+          "draft": 0
+        },
+        "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 59, 30.85 W, 1800 MHz"
+      },
+      "rejected": true,
+      "recovered": true
+    },
+    {
+      "injected_model": 1,
+      "bad": {
+        "source_id": "guard-injection-nonpilot",
+        "repeat": 0,
+        "method": "FIXED_K4",
+        "input_tokens": 5,
+        "max_new_tokens": 4,
+        "min_new_tokens": 0,
+        "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 59, 30.77 W, 1800 MHz",
+        "raw_logits_all_finite": false,
+        "seconds": 0.12232299998868257,
+        "error": "FloatingPointError('non-finite raw model logits detected')",
+        "failure_phase": "selector_and_generation",
+        "output_tokens": 0,
+        "output_ids": [],
+        "forward_counts": {
+          "target": 4,
+          "draft": 3
+        },
+        "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 60, 32.69 W, 1800 MHz"
+      },
+      "recovery": {
+        "source_id": "guard-injection-nonpilot",
+        "repeat": 0,
+        "method": "AR",
+        "input_tokens": 5,
+        "max_new_tokens": 16,
+        "min_new_tokens": 16,
+        "before": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 60, 33.10 W, 1800 MHz",
+        "raw_logits_all_finite": true,
+        "seconds": 0.31070619996171445,
+        "selected": "AR",
+        "uncertain": false,
+        "output_tokens": 16,
+        "output_ids": [
+          7785,
+          15,
+          187,
+          187,
+          510,
+          5347,
+          273,
+          253,
+          1986,
+          2077,
+          310,
+          5041,
+          13,
+          399,
+          15,
+          36
+        ],
+        "peak_allocated": 3170861568,
+        "peak_reserved": 3212836864,
+        "assistant_config_after": {
+          "max_length": null,
+          "max_new_tokens": null,
+          "min_length": null,
+          "min_new_tokens": null,
+          "early_stopping": null,
+          "max_time": null,
+          "stop_strings": null,
+          "do_sample": null,
+          "num_beams": null,
+          "use_mtp": null,
+          "use_cache": true,
+          "cache_implementation": null,
+          "cache_config": null,
+          "max_cache_len": null,
+          "temperature": null,
+          "top_k": null,
+          "top_p": null,
+          "min_p": null,
+          "top_h": null,
+          "typical_p": null,
+          "epsilon_cutoff": null,
+          "eta_cutoff": null,
+          "repetition_penalty": null,
+          "encoder_repetition_penalty": null,
+          "length_penalty": null,
+          "no_repeat_ngram_size": null,
+          "bad_words_ids": null,
+          "renormalize_logits": null,
+          "forced_bos_token_id": null,
+          "forced_eos_token_id": null,
+          "remove_invalid_values": null,
+          "exponential_decay_length_penalty": null,
+          "suppress_tokens": null,
+          "begin_suppress_tokens": null,
+          "sequence_bias": null,
+          "token_healing": null,
+          "guidance_scale": null,
+          "watermarking_config": null,
+          "num_return_sequences": null,
+          "output_attentions": null,
+          "output_hidden_states": null,
+          "output_scores": null,
+          "output_logits": null,
+          "return_dict_in_generate": null,
+          "pad_token_id": null,
+          "bos_token_id": 0,
+          "eos_token_id": 0,
+          "encoder_no_repeat_ngram_size": null,
+          "decoder_start_token_id": null,
+          "is_assistant": null,
+          "num_assistant_tokens": null,
+          "num_assistant_tokens_schedule": null,
+          "assistant_confidence_threshold": null,
+          "prompt_lookup_num_tokens": null,
+          "max_matching_ngram_size": null,
+          "assistant_early_exit": null,
+          "assistant_lookbehind": null,
+          "target_lookbehind": null,
+          "assistant_ensemble_weight": null,
+          "speculation_type": null,
+          "compile_config": null,
+          "disable_compile": null,
+          "continuous_batching_config": null,
+          "low_memory": null,
+          "penalty_alpha": null,
+          "dola_layers": null,
+          "diversity_penalty": null,
+          "num_beam_groups": null,
+          "constraints": null,
+          "force_words_ids": null,
+          "prefill_chunk_size": null,
+          "_from_model_config": true,
+          "transformers_version": "5.24.1"
+        },
+        "error": null,
+        "forward_counts": {
+          "target": 16,
+          "draft": 0
+        },
+        "after": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 2897 MiB, 572.16, 60, 34.28 W, 2520 MHz"
+      },
+      "rejected": true,
+      "recovered": true
+    }
+  ],
+  "checks": {
+    "initial_logits_finite": false,
+    "real_16_token_exact_ids": false,
+    "actual_cached_q1": false,
+    "some_acceptance": false,
+    "some_rejection": true,
+    "injected_target_and_draft_rejected": true,
+    "recovery_and_flag_reset": true,
+    "config_reset": true,
+    "flag_cleared": true
+  },
+  "passed": false
+}

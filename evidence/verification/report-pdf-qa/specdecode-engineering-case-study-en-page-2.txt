@@ -1,0 +1,29 @@
+SpecDecode-Lab v3.6 | Exploratory pilot | Correctness restored; no speed-up established 2
+Figure 1 (v3.5 diagnostic, unchanged). Same 43-token prefix; AR scores both candidates 13.9921875 and takes the first index, fixed-k4
+verification scores 7016 one FP16 step higher.
+3. Separating query shape from cache history
+The v3.5 diagnostic could not tell whether the query shape (q=1 vs a q=5 verification block) or the cache
+history (KV written by different call shapes) mattered, because both changed together. We replayed the
+recorded target-call sequences of both methods, cropping the cache exactly as assisted generation did, and
+reproduced the recorded values of both candidate logits (the original record stores top-5 values only). We then
+changed one factor at a time. Only the exposed source was used.
+Condition Cache history Query logit 1469 logit 7016 argmax
+Original AR record,
+replayed
+AR q=1 13.9921875 13.9921875 1469
+Original fixed-k4
+record, replayed
+k4 blocks q=5 13.9921875 14.0000000 7016
+Shape only AR q=5 13.9921875 13.9921875 1469
+Shape only AR q=2 14.0000000 14.0000000 1469
+History only k4 blocks q=1, q=1 14.0000000 14.0000000 1469
+Changing only the shape, or only the history, still selects 1469 (sometimes through an exact 14.0 tie). Only the
+combination reproduces 7016. The two caches differ from position 0 at layer 1 and above; attributing this to
+the different prefill lengths (36 vs 32 tokens) is an inference, not separately isolated. Applying the
+language-model head in FP32 to the AR path's own FP16 hidden state ranks 7016 first by 0.00125, which is
+below half an FP16 step at this magnitude (0.0039); a full FP32 forward gives a margin of 6.4e-05. Hence the
+FP16 AR answer 1469 was itself a tie resolved by index order.
+Bounded interpretation: two legitimate FP16 execution orders accumulate different rounding, which flips the
+greedy decision at a genuine near-tie. We do not claim a single faulty kernel or a cache bug, and FP32 does
+not guarantee bitwise equality on arbitrary inputs: it lowers the rounding scale by roughly 2^13, so ties below
+about 1e-5 could still flip. The O-S-P1 margin is only about six times that scale.

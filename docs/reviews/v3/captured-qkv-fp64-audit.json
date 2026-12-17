@@ -1,0 +1,64 @@
+{
+  "scope": "C independent CPU FP64 reference on captured failed QKV; no performance/GPU",
+  "records": [
+    {
+      "file": "evidence\\verification\\repaired-attention-diagnostic-20261129T154920016024Z\\first-failure-1-layer-10.pt",
+      "sha256": "0a4e95969facba65d19cbb5d3c93fa93602864909aa15bd54911a7da195cb3b2",
+      "query_shape": [
+        1,
+        12,
+        5,
+        64
+      ],
+      "mask_shape": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "mask_dtype": "torch.float16",
+      "mask_values": [
+        -65504.0,
+        0.0
+      ],
+      "strict_causal_positions_confirmed": true,
+      "fp64_scaled_min": -76427.59240436554,
+      "fp64_scaled_max": 17100.539475393714,
+      "scaled_values_outside_fp16": 5,
+      "reference_probabilities_finite": true,
+      "reference_output_finite": true,
+      "fp64_legacy_finite_sentinel_max_masked_probability": 0.0,
+      "fp64_true_causal_max_masked_probability": 0.0
+    },
+    {
+      "file": "evidence\\verification\\repaired-attention-diagnostic-20261129T154920016024Z\\first-failure-3-layer-10.pt",
+      "sha256": "10b673f76e0894d45ac1a68d5bc6b3b14fb6c229928db49600606cfd7eb7d8be",
+      "query_shape": [
+        1,
+        12,
+        21,
+        64
+      ],
+      "mask_shape": [
+        1,
+        1,
+        21,
+        21
+      ],
+      "mask_dtype": "torch.float16",
+      "mask_values": [
+        -65504.0,
+        0.0
+      ],
+      "strict_causal_positions_confirmed": true,
+      "fp64_scaled_min": -110889.79440718889,
+      "fp64_scaled_max": 72667.40107856691,
+      "scaled_values_outside_fp16": 231,
+      "reference_probabilities_finite": true,
+      "reference_output_finite": true,
+      "fp64_legacy_finite_sentinel_max_masked_probability": 0.0,
+      "fp64_true_causal_max_masked_probability": 0.0
+    }
+  ],
+  "passed": true
+}

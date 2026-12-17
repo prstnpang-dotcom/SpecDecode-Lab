@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "config_hash": "cff920b0568ce244577c1511bfffcffa8138776291e5ed9ab2d18c58f7086169",
+  "data_hash": "ec51cac37d983b0e2af9bbb65b4368d3e092248db965b60bbf6af28a60ebe7fd",
+  "GLOBAL": {
+    "selected": "AR",
+    "uncertain": true,
+    "rank_reversal": true,
+    "costs_by_repeat_and_pooled": [
+      {
+        "AR": 0.030898985937710677,
+        "FIXED_K4": 0.037213908593003
+      },
+      {
+        "AR": 0.03169076406175009,
+        "FIXED_K4": 0.03598558359408344
+      },
+      {
+        "AR": 0.03129487499973038,
+        "FIXED_K4": 0.03659974609354322
+      }
+    ],
+    "source_ids": [
+      "C-L-C1",
+      "C-L-P1",
+      "C-S-C1",
+      "C-S-P1"
+    ]
+  },
+  "BUCKET": {
+    "short": {
+      "selected": "AR",
+      "uncertain": true,
+      "rank_reversal": true,
+      "costs_by_repeat_and_pooled": [
+        {
+          "AR": 0.02902000468748156,
+          "FIXED_K4": 0.03922297656208684
+        },
+        {
+          "AR": 0.03353238906129263,
+          "FIXED_K4": 0.03587265625174041
+        },
+        {
+          "AR": 0.0312761968743871,
+          "FIXED_K4": 0.037547816406913626
+        }
+      ],
+      "source_ids": [
+        "C-S-C1",
+        "C-S-P1"
+      ]
+    },
+    "long": {
+      "selected": "AR",
+      "uncertain": true,
+      "rank_reversal": true,
+      "costs_by_repeat_and_pooled": [
+        {
+          "AR": 0.032777967187939794,
+          "FIXED_K4": 0.035204840623919154
+        },
+        {
+          "AR": 0.02984913906220754,
+          "FIXED_K4": 0.036098510936426464
+        },
+        {
+          "AR": 0.03131355312507367,
+          "FIXED_K4": 0.03565167578017281
+        }
+      ],
+      "source_ids": [
+        "C-L-C1",
+        "C-L-P1"
+      ]
+    }
+  },
+  "fit_seconds": {
+    "GLOBAL": 6.450002547353506e-05,
+    "BUCKET": 4.710000939667225e-05
+  },
+  "cost": {
+    "acquisition_seconds": 19.33531810005661,
+    "total_fit_seconds": 0.0001558999065309763,
+    "warmup_seconds": 2.8573761000297964,
+    "inclusive_seconds_before_serialization": 22.19285009999294
+  },
+  "calibration_run_ids": [
+    "C-S-P1:0:FIXED_K4",
+    "C-S-P1:0:AR",
+    "C-S-P1:1:AR",
+    "C-S-P1:1:FIXED_K4",
+    "C-S-C1:0:AR",
+    "C-S-C1:0:FIXED_K4",
+    "C-S-C1:1:FIXED_K4",
+    "C-S-C1:1:AR",
+    "C-L-P1:0:FIXED_K4",
+    "C-L-P1:0:AR",
+    "C-L-P1:1:FIXED_K4",
+    "C-L-P1:1:AR",
+    "C-L-C1:0:AR",
+    "C-L-C1:0:FIXED_K4",
+    "C-L-C1:1:AR",
+    "C-L-C1:1:FIXED_K4"
+  ]
+}

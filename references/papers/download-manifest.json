@@ -1,0 +1,26 @@
+[
+  {
+    "file": "leviathan-2023.pdf",
+    "source_url": "https://proceedings.mlr.press/v202/leviathan23a/leviathan23a.pdf",
+    "retrieval_date": "2026-11-28",
+    "status": "downloaded",
+    "bytes": 479566,
+    "sha256": "b287adca11d8126e86dfd6facf162f74f2f6dcfefdef9130af7dde35b08e1d1d"
+  },
+  {
+    "file": "banditspec-2025.pdf",
+    "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/hou25h/hou25h.pdf",
+    "retrieval_date": "2026-11-28",
+    "status": "downloaded",
+    "bytes": 902266,
+    "sha256": "8fd97746a13f171a876f2d6015f50e09128ef1030a7ddec1929a5201d19022ad"
+  },
+  {
+    "file": "nightjar-v5-2026.pdf",
+    "source_url": "https://arxiv.org/pdf/2512.22420v5",
+    "retrieval_date": "2026-11-28",
+    "status": "downloaded",
+    "bytes": 1965411,
+    "sha256": "b9e589d917faa76fdaf2859342a3a25b2b30859cfa581d9ba87eba30f0585533"
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "scope": "C independent post-calibration checkpoint; no observation seen/no tuning",
+  "checks": {
+    "complete_no_failures": true,
+    "freeze_unchanged": true,
+    "config_exact": true,
+    "data_exact": true,
+    "strict_rows_pass": true,
+    "randomized_order_exact": true,
+    "run_ids_exact": true,
+    "policy_GLOBAL": true,
+    "policy_short": true,
+    "policy_long": true,
+    "cost_valid": true,
+    "metadata_count_mode": true,
+    "warmup_correct": true,
+    "budget_remaining": true
+  },
+  "passed": true,
+  "policies_recomputed": {
+    "GLOBAL": {
+      "selected": "AR",
+      "uncertain": true,
+      "source_repeat_difference_seconds": {
+        "C-L-C1": [
+          -0.3009237999795005,
+          -0.3513164999894798
+        ],
+        "C-L-P1": [
+          0.14560390007682145,
+          -0.048643299960531294
+        ],
+        "C-S-C1": [
+          -0.09657839999999851,
+          0.14738689991645515
+        ],
+        "C-S-P1": [
+          -0.5564117999747396,
+          -0.2971640001051128
+        ]
+      },
+      "rank_reversals": {
+        "C-L-C1": false,
+        "C-L-P1": true,
+        "C-S-C1": true,
+        "C-S-P1": false
+      },
+      "costs": [
+        {
+          "AR": 0.030898985937710677,
+          "FIXED_K4": 0.037213908593003
+        },
+        {
+          "AR": 0.03169076406175009,
+          "FIXED_K4": 0.03598558359408344
+        },
+        {
+          "AR": 0.03129487499973038,
+          "FIXED_K4": 0.03659974609354322
+        }
+      ]
+    },
+    "short": {
+      "selected": "AR",
+      "uncertain": true,
+      "source_repeat_difference_seconds": {
+        "C-S-C1": [
+          -0.09657839999999851,
+          0.14738689991645515
+        ],
+        "C-S-P1": [
+          -0.5564117999747396,
+          -0.2971640001051128
+        ]
+      },
+      "rank_reversals": {
+        "C-S-C1": true,
+        "C-S-P1": false
+      },
+      "costs": [
+        {
+          "AR": 0.02902000468748156,
+          "FIXED_K4": 0.03922297656208684
+        },
+        {
+          "AR": 0.03353238906129263,
+          "FIXED_K4": 0.03587265625174041
+        },
+        {
+          "AR": 0.0312761968743871,
+          "FIXED_K4": 0.037547816406913626
+        }
+      ]
+    },
+    "long": {
+      "selected": "AR",
+      "uncertain": true,
+      "source_repeat_difference_seconds": {
+        "C-L-C1": [
+          -0.3009237999795005,
+          -0.3513164999894798
+        ],
+        "C-L-P1": [
+          0.14560390007682145,
+          -0.048643299960531294
+        ]
+      },
+      "rank_reversals": {
+        "C-L-C1": false,
+        "C-L-P1": true
+      },
+      "costs": [
+        {
+          "AR": 0.032777967187939794,
+          "FIXED_K4": 0.035204840623919154
+        },
+        {
+          "AR": 0.02984913906220754,
+          "FIXED_K4": 0.036098510936426464
+        },
+        {
+          "AR": 0.03131355312507367,
+          "FIXED_K4": 0.03565167578017281
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "runs.jsonl": "605635d4755121a3eb116956984a5f3baeaa10221f6966e5bd0c1267da960de3",
+    "policy.json": "086aea8f56b82937a9306bde366c05389453f34ee5a8ceba3322212056f12e17",
+    "config.json": "c769aea116550bdf669652bb576575101e95ecaed07da2fa0ec5100262ff57a1",
+    "metadata.json": "6dd05b516ec1648ce1d3132afa0ad4ec6f5f38f21bd28db508a1e8ff21c0e624",
+    "serialization.json": "c9178c9f0f5823cc290cb6d50e10c40c424183f0f9c484aed740b818432c9281",
+    "completion.json": "306352baece12e4966743fe99cd425dc6fbfdab28311fbe75bc9327655885557"
+  },
+  "gpu_budget_remaining_seconds": 2522.3816071001347,
+  "raw_timed_seconds": 17.38102299987804,
+  "acquisition_seconds": 19.33531810005661,
+  "inclusive_seconds_with_serialization": 22.193394900066778
+}

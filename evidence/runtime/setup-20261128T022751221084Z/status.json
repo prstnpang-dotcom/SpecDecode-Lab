@@ -1,0 +1,10 @@
+{
+  "status": "setup stopped/failed; no hardware insufficiency or performance conclusion",
+  "steps": [],
+  "error": "ModuleNotFoundError(\"No module named 'specdecode_lab'\")",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\scripts\\await_models_and_verify.py\", line 33, in <module>\n    if isinstance(rows,list) and len(rows)==2:validate_models(rows);break\n                                              ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Projects\\SpecDecode-Lab\\scripts\\await_models_and_verify.py\", line 16, in validate_models\n    from specdecode_lab.runner import MODELS,WEIGHT_SHAS\nModuleNotFoundError: No module named 'specdecode_lab'\n",
+  "finished_utc": "2026-11-28T03:35:11.734572+00:00",
+  "attempt": "evidence\\runtime\\setup-20261128T022751221084Z",
+  "elapsed_seconds": 4040.515000000014,
+  "pid": 7460
+}

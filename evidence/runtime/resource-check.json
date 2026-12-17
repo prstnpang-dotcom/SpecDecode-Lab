@@ -1,0 +1,13 @@
+{
+  "checked": "2026-11-28 Asia/Shanghai",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 6071 MiB, 572.16",
+  "ram_total": 16844877824,
+  "ram_free_kb": 2137608,
+  "disk_free": 279287582720,
+  "python": "Python 3.12.0",
+  "project_venv": true,
+  "planned_peak_storage_gib": 30,
+  "storage_budget_pass": true,
+  "reused_existing_model_weights": false,
+  "existing_wheel_search": "D tools python_wheels and semi_research_venv no matching torch files"
+}

@@ -1,0 +1,45 @@
+When Speculation Does Not Pay: Correctness, Calibration, and
+Latency Heterogeneity on a Laptop GPU
+SpecDecode-Lab
+Technical Report - Mathematical revision, 6 December 2026
+Abstract
+Speculative decoding can reduce serial target-model evaluations, but its wall-clock benefit depends on the draft model,
+verification shape, acceptance pattern, hardware, request length, and controller overhead. This paper reports a bounded
+engineering study of short-request speculative decoding on an NVIDIA RTX 4060 Laptop GPU. We compare ordinary
+autoregressive decoding (AR), fixed-length speculation with four draft tokens (fixed k4), the native Hugging Face dy-
+namic assistant, a globally calibrated request-level selector (GLOBAL), and a selector conditioned only on input-length
+buckets (BUCKET). The target and draft models are Pythia-1.4B and Pythia-160M; decoding is greedy, batch size is one,
+inputs contain 32 or 96 tokens, and generation is capped at 32 tokens.
+An FP16 protocol stopped after 5 of 80 planned observation requests because fixed k4 emitted a different twelfth token
+from AR. Controlled same-prefix replay showed that the disputed candidates formed a genuine near-tie: their margin
+in a fresh FP32 forward pass was 6.39e-5, far below the FP16 spacing near logits of magnitude 14. Shape-only and
+cache-history-only interventions did not reproduce the flip; their combination did. We therefore froze a one-change
+FP32 protocol without relaxing the exact-ID gate. All 16 calibration and 80 observation rows then produced identical
+token IDs across their required comparisons.
+Correctness on the tested requests did not translate into stable acceleration. The ratio of mean AR latency to mean method
+latency was 1.011 for fixed k4 and 0.990 for the dynamic assistant. Per-source ratios ranged from 0.743 to 1.432 and from
+0.536 to 1.696, respectively. The mean of source ratios gave 1.076 and 1.119, illustrating how aggregation choice can
+change the summary. GLOBAL and BUCKET selected AR for every observation request, so neither a bucket benefit nor
+a finite calibration payback was established. The contribution is a reproducible correctness-first evaluation and numerical
+case study, not a new speculative-decoding algorithm or a throughput claim.
+1. Introduction
+Autoregressive language-model generation commits tokens sequentially, so each additional token ordinarily requires
+another target-model evaluation. Speculative decoding uses a faster approximation model to draft candidate tokens and
+asks the target model to verify several positions together. Correct implementations preserve the target distribution while
+potentially reducing the number of expensive serial target calls [1, 2]. Whether this potential becomes a wall-clock gain is
+an empirical systems question: drafting, verification, cache operations, synchronization, and controller logic all consume
+time, and the useful balance can change with models, prompts, output length, precision, and hardware.
+Existing work already adapts candidate length, uses confidence thresholds, selects configurations online, or optimizes tree
+shapes for particular devices [3-8]. Consequently, choosing a draft length from measured costs or disabling speculation
+is not by itself a new algorithmic contribution. We likewise treat our simple input-length lookup as an engineering
+heuristic, not a novel method. The unresolved question for this project is narrower and practical: under a consumer 8 GB
+laptop GPU, short inputs, short outputs, and a small target/draft pair, is there enough benefit to justify speculation and
+a calibration stage? If results vary across inputs, does an input-length bucket improve on a single global decision under
+the same calibration budget?
+This question has a second constraint. Greedy assisted decoding should return the same token sequence as greedy AR
+when the target model supplies the same conditional argmax at every committed prefix. However, mathematically equiv-
+alent floating-point computations are not guaranteed to be bitwise identical when operation shapes or reduction orders
+differ [9]. Verification blocks and token-at-a-time decoding use different query shapes and cache histories. A latency
+result is therefore invalid for this study if those paths emit different token IDs, even when both outputs are finite and
+linguistically plausible.
+1

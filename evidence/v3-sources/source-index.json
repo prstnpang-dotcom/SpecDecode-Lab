@@ -1,0 +1,78 @@
+{
+  "checked_date": "2026-11-28",
+  "agent": "B",
+  "scope": "Targeted static source and literature evidence; no GPU run, paper reproduction, or independent review approval",
+  "transformers_commit": "e68083bdf4035ba6d75976a3b7ce15c98a61f278",
+  "sources": [
+    {
+      "id": "hf-candidate",
+      "url": "https://github.com/huggingface/transformers/blob/e68083bdf4035ba6d75976a3b7ce15c98a61f278/src/transformers/generation/candidate_generator.py",
+      "version": "v5.24.1",
+      "commit": "e68083bdf4035ba6d75976a3b7ce15c98a61f278",
+      "read_depth": "Examined relevant config and update source lines; fresh GitHub connector refetch",
+      "local": "evidence/v3-sources/candidate_generator-fixed-refetch.py",
+      "supports": "Assistant config source; exact type/sklearn/ROC eligibility",
+      "does_not_support": "Runtime correctness or speed"
+    },
+    {
+      "id": "cohere-dsd",
+      "url": "https://cohere.com/blog/hardware-aware-dynamic-speculative-decoding",
+      "published": "2026-07-10",
+      "version": "Webpage; no commit fixed",
+      "read_depth": "Read profiling, lookup and engineering sections",
+      "supports": "Offline profiling to runtime lookup precedes project",
+      "does_not_support": "Our speed; equivalent workload; implementation reproduction"
+    },
+    {
+      "id": "banditspec",
+      "url": "https://proceedings.mlr.press/v267/hou25h.html",
+      "version": "ICML 2025 proceedings",
+      "read_depth": "This pass metadata and abstract; targeted section 6.2 conclusions reused from prior local audit",
+      "supports": "Prior online configuration selection",
+      "does_not_support": "Current reproduction or inherited regret guarantees"
+    },
+    {
+      "id": "leviathan",
+      "url": "https://proceedings.mlr.press/v202/leviathan23a.html",
+      "version": "ICML 2023 proceedings",
+      "read_depth": "Reused prior local targeted reading audit, not reread full text",
+      "supports": "Prior correctness and cost formulation",
+      "does_not_support": "Local FP16 equality or acceleration"
+    },
+    {
+      "id": "nightjar",
+      "url": "https://arxiv.org/abs/2512.22420v5",
+      "version": "arXiv v5",
+      "read_depth": "Reused prior local sections 4-5 audit, not reread full text",
+      "supports": "Prior disabling/restarting and cache cost",
+      "does_not_support": "Runtime reproduction"
+    },
+    {
+      "id": "torch-cuda",
+      "url": "https://docs.pytorch.org/docs/2.9/notes/cuda.html",
+      "version": "2.9 docs",
+      "read_depth": "Asynchronous execution and numeric precision sections",
+      "supports": "Synchronization required for correct elapsed measurement",
+      "does_not_support": "Request wall equals sum of CUDA event costs"
+    },
+    {
+      "id": "torch-wheel",
+      "url": "https://pytorch.org/get-started/previous-versions/",
+      "version": "2.9.1 listing, webpage not frozen",
+      "read_depth": "Windows/Linux CUDA 12.6 wheel lines",
+      "supports": "Official Windows cu126 route exists",
+      "does_not_support": "Installed environment or local smoke"
+    },
+    {
+      "id": "nvidia-compat",
+      "url": "https://docs.nvidia.com/deploy/cuda-compatibility/latest/minor-version-compatibility.html",
+      "version": "Current official webpage, not commit frozen",
+      "read_depth": "Compatibility table and caveats",
+      "supports": "CUDA major families differ in minimum driver requirement",
+      "does_not_support": "Feature completeness or local application success"
+    }
+  ],
+  "literature_reproduced": [],
+  "gpu_runs": [],
+  "review_status": "Not a C review"
+}

@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-11-29T13:05:45.231992+00:00",
+  "argv": [
+    "D:\\AI-Projects\\SpecDecode-Lab\\src\\specdecode_lab\\__main__.py",
+    "doctor",
+    "--out",
+    "evidence/runtime/setup-20261129T130541846589Z/doctor"
+  ],
+  "code_hash": "51248ec250b1bdadbb927df2009441899eeb388f6f2162f9ac44852e122783aa",
+  "status": "started"
+}

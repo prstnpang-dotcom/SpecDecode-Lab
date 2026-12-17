@@ -1,0 +1,35 @@
+SpecDecode-Lab v3.6 | Exploratory pilot | Correctness restored; no speed-up established 1
+Correctness restored, speed not demonstrated: a
+speculative-decoding pilot on a laptop GPU
+Exploratory engineering case study | SpecDecode-Lab | v3.6 | 30 November 2026
+Abstract
+We studied request-level choice between autoregressive decoding (AR) and speculative decoding on an RTX
+4060 Laptop GPU with Pythia-1.4b as target and Pythia-160m as draft (batch 1, greedy). Five methods were
+compared: AR, fixed k4, the native Hugging Face dynamic assistant (HF dynamic), a calibrated global selector
+(GLOBAL) and an input-length selector (BUCKET). An earlier FP16 protocol (v3.5) stopped after 5 of 80
+observation requests because fixed k4 emitted a different token from AR. A controlled replay of that one
+exposed case showed the disagreement arises at a genuine near-tie: in FP32 the two candidates differ by
+6.4e-05 logits, below FP16 resolution. Neither execution path is wrong; different but legitimate FP16
+computation orders round differently. Protocol v3.6 runs both models and all methods in FP32 and changes
+nothing else. Under v3.6 all 16 calibration and 80 observation requests produced identical token IDs across all
+five methods and both repeats, and the strict analyzer accepted the run. Speed, however, was not
+demonstrated: the ratio of mean AR latency to mean method latency was 1.011 for fixed k4 and 0.990 for HF
+dynamic, per-source ratios ranged from 0.74 to 1.43 for fixed k4, and the two summaries disagree in direction
+for HF dynamic. GLOBAL and BUCKET fell back to AR on every request. This is a correctness and
+measurement case study, not a throughput result.
+1. Question and design
+Could a shared calibration budget justify speculative decoding for short requests, and could length buckets
+improve on a global choice? The design uses four synthetic calibration sources and eight synthetic
+observation sources (AI-authored text, not deployment traffic), inputs of 32 or 96 tokens, at most 32 generated
+tokens, and two technical repeats per source. Repeats are not independent samples. GLOBAL and BUCKET
+share 16 calibration calls; k4 is chosen only if pooled and repeat-wise improvements reach 5% with consistent
+per-source signs, otherwise the selector falls back to AR and flags the choice as uncertain. Fixed k4 is not a
+development-selected best fixed k.
+Every observation block requires exact token-ID equality across all methods and repeats; any mismatch stops
+the run and forbids performance output. This gate was never relaxed.
+From a stopped FP16 run to a controlled diagnosis
+2. The v3.5 counterexample
+v3.5 kept FP16 weights and KV cache, with FP32 attention scores and softmax added after stock FP16 eager
+attention overflowed. Its first observation source, O-S-P1, failed: fixed k4 chose token 7016 at the twelfth
+generated token where AR chose 1469, with finite logits on both paths. The run stopped with 75 requests
+unexecuted; that stopped run is retained unchanged.

@@ -1,0 +1,42 @@
+O-S-P1 O-S-C1 O-S-F1 O-S-P2 O-L-P1 O-L-C1 O-L-F1 O-L-P2
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+1.8
+AR median latency / method median latency
+(>1 favours speculative method)
+parity with AR
+Fixed k4 HF dynamic
+Figure 3: Source-level latency effects were heterogeneous. Fixed k4 and HF dynamic both helped some sources and hurt
+others; three of eight sources were slower than AR for each speculative baseline.
+provide direct repeatability evidence independently of the aggregation difference. All 80 executed observation rows
+have zero runtime errors; this observed failure fraction is not a reliability guarantee.
+6.4 Target calls and mechanism evidence
+Table 3 links latency ratios to the median number of target forward calls. AR uses 32 target calls for a 32-token continu-
+ation. Fixed k4 used between 8 and 15; HF dynamic used between 4 and 16. Fewer target calls generally coincided with
+larger gains, but this relationship was not sufficient: total latency also included draft calls, variable verification shapes,
+and runtime overhead.
+Table 3: Source-level latency ratios and target forward calls. A ratio above one favors speculation.
+Source Fixed k4 ratio Fixed target calls HF ratio HF target calls
+O-S-P1 1.190 9 1.033 10
+O-S-C1 0.802 13 0.972 14
+O-S-F1 1.432 8 1.696 4
+O-S-P2 1.036 11 1.248 10
+O-L-P1 0.775 14 0.536 16
+O-L-C1 1.277 8 1.115 6
+O-L-F1 1.354 8 1.579 4
+O-L-P2 0.743 15 0.775 15
+6.5 Calibration payback
+Let 𝐶𝑏,𝑚 be extra upfront seconds required to deploy policy 𝑚 rather than baseline 𝑏, including only costs not already
+shared. For 𝑁 future requests and constant mean saving 𝛿𝑏,𝑚, the assumed net time saving and continuous break-even
+count are
+𝐵(𝑁 ) = 𝑁 𝛿𝑏,𝑚 − 𝐶𝑏,𝑚, 𝑁 ∗ = 𝐶𝑏,𝑚 𝛿𝑏,𝑚 (𝛿𝑏,𝑚 > 0). (12)
+The smallest integer count with nonnegative saving is ⌈𝑁 ∗⌉. With positive cost and 𝛿 ≤ 0, no finite count breaks even.
+This derivation assumes the future workload mix and runtime costs remain comparable; calibration does not guarantee
+either assumption. If a valid saving interval were [𝑎, 𝑏] with 𝑎 > 0, fixed-cost payback would lie in [𝐶/𝑏, 𝐶/𝑎]; if the
+interval reached zero, no finite upper bound would follow. This is a conditional uncertainty rule only: no such interval
+was computed here.
+9
